@@ -1,0 +1,47 @@
+{
+  "accuracy": 0.6912114014251781,
+  "macro_f1": 0.6623939005132253,
+  "weighted_f1": 0.7050344303179035,
+  "per_class": {
+    "0": {
+      "precision": 0.8536082474226804,
+      "recall": 0.6865671641791045,
+      "f1": 0.7610294117647058,
+      "support": 603.0
+    },
+    "1": {
+      "precision": 0.47058823529411764,
+      "recall": 0.702928870292887,
+      "f1": 0.5637583892617449,
+      "support": 239.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      414,
+      189
+    ],
+    [
+      71,
+      168
+    ]
+  ],
+  "roc_auc_ovr_macro": null,
+  "run_name": "cross_RiceLeafBD_to_BRRI_efficientnet_b0",
+  "arch": "efficientnet_b0",
+  "mode": "cross",
+  "source": "RiceLeafBD",
+  "target": "BRRI",
+  "labels": [
+    "Healthy",
+    "Tungro"
+  ],
+  "n_train": 664,
+  "n_val": 118,
+  "n_test": 842,
+  "best_val_macro_f1": 1.0,
+  "parameters": 4010110,
+  "training_seconds": 734.6,
+  "model_file_mb": 16.35,
+  "cpu_inference_ms_per_image": 65.6
+}

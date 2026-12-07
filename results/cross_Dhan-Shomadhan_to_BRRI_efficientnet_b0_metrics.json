@@ -1,0 +1,61 @@
+{
+  "accuracy": 0.2013274336283186,
+  "macro_f1": 0.15655383831036648,
+  "weighted_f1": 0.11919514875940922,
+  "per_class": {
+    "0": {
+      "precision": 0.3125,
+      "recall": 0.05938242280285035,
+      "f1": 0.0998003992015968,
+      "support": 421.0
+    },
+    "1": {
+      "precision": 0.6944444444444444,
+      "recall": 0.035919540229885055,
+      "f1": 0.06830601092896176,
+      "support": 696.0
+    },
+    "2": {
+      "precision": 0.17983870967741936,
+      "recall": 0.9330543933054394,
+      "f1": 0.30155510480054093,
+      "support": 239.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      25,
+      7,
+      389
+    ],
+    [
+      43,
+      25,
+      628
+    ],
+    [
+      12,
+      4,
+      223
+    ]
+  ],
+  "roc_auc_ovr_macro": 0.5161006742692678,
+  "run_name": "cross_Dhan-Shomadhan_to_BRRI_efficientnet_b0",
+  "arch": "efficientnet_b0",
+  "mode": "cross",
+  "source": "Dhan-Shomadhan",
+  "target": "BRRI",
+  "labels": [
+    "Leaf Scald",
+    "Rice Blast",
+    "Tungro"
+  ],
+  "n_train": 581,
+  "n_val": 103,
+  "n_test": 1356,
+  "best_val_macro_f1": 0.7265176082380383,
+  "parameters": 4011391,
+  "training_seconds": 1076.7,
+  "model_file_mb": 16.36,
+  "cpu_inference_ms_per_image": 57.1
+}

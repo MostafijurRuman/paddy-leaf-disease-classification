@@ -1,0 +1,19 @@
+Run cross_Dhan-Shomadhan_to_BRRI_efficientnet_b0: labels=['Leaf Scald', 'Rice Blast', 'Tungro']
+  train=581 val=103 test=1356
+  epoch 1 (phase 1) loss=1.0678 val_macro_f1=0.5083 [155.1s]
+  epoch 2 (phase 1) loss=0.9512 val_macro_f1=0.6103 [146.7s]
+  epoch 3 (phase 1) loss=0.8720 val_macro_f1=0.6107 [151.2s]
+  epoch 4 (phase 2) loss=0.8295 val_macro_f1=0.6748 [158.7s]
+  epoch 5 (phase 2) loss=0.7496 val_macro_f1=0.7265 [154.8s]
+  epoch 6 (phase 2) loss=0.6750 val_macro_f1=0.7150 [156.4s]
+  epoch 7 (phase 2) loss=0.6389 val_macro_f1=0.7035 [153.4s]
+{
+  "accuracy": 0.2013274336283186,
+  "macro_f1": 0.15655383831036648,
+  "weighted_f1": 0.11919514875940922,
+  "roc_auc_ovr_macro": 0.5161006742692678,
+  "parameters": 4011391,
+  "model_file_mb": 16.36,
+  "cpu_inference_ms_per_image": 57.1
+}
+Finished cross_Dhan-Shomadhan_to_BRRI_efficientnet_b0 in 17.9 min (training)

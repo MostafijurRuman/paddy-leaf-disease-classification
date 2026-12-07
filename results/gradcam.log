@@ -1,0 +1,3 @@
+Grad-CAM for combined_efficientnet_b0: 12 correct examples, 12 misclassified examples (of 108 total errors)
+Wrote /home/hatch/workspace/thesis-paddy/figures/gradcam_correct_panel.png
+Wrote /home/hatch/workspace/thesis-paddy/figures/gradcam_mistakes_panel.png

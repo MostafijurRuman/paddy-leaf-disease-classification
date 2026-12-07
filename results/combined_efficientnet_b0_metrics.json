@@ -1,0 +1,115 @@
+{
+  "accuracy": 0.8288431061806656,
+  "macro_f1": 0.8289564795406648,
+  "weighted_f1": 0.8283197357088105,
+  "per_class": {
+    "0": {
+      "precision": 0.9014084507042254,
+      "recall": 0.8648648648648649,
+      "f1": 0.8827586206896552,
+      "support": 74.0
+    },
+    "1": {
+      "precision": 0.7848101265822784,
+      "recall": 0.96875,
+      "f1": 0.8671328671328671,
+      "support": 128.0
+    },
+    "2": {
+      "precision": 0.7446808510638298,
+      "recall": 0.7291666666666666,
+      "f1": 0.7368421052631579,
+      "support": 96.0
+    },
+    "3": {
+      "precision": 0.8161764705882353,
+      "recall": 0.7655172413793103,
+      "f1": 0.7900355871886121,
+      "support": 145.0
+    },
+    "4": {
+      "precision": 0.7547169811320755,
+      "recall": 0.9302325581395349,
+      "f1": 0.8333333333333334,
+      "support": 43.0
+    },
+    "5": {
+      "precision": 0.957983193277311,
+      "recall": 0.7862068965517242,
+      "f1": 0.8636363636363636,
+      "support": 145.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      64,
+      0,
+      3,
+      5,
+      2,
+      0
+    ],
+    [
+      0,
+      124,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      4,
+      70,
+      11,
+      4,
+      3
+    ],
+    [
+      2,
+      19,
+      7,
+      111,
+      4,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      40,
+      0
+    ],
+    [
+      1,
+      11,
+      13,
+      3,
+      3,
+      114
+    ]
+  ],
+  "roc_auc_ovr_macro": 0.9751533133326981,
+  "run_name": "combined_efficientnet_b0",
+  "arch": "efficientnet_b0",
+  "mode": "combined",
+  "source": null,
+  "target": null,
+  "labels": [
+    "Brown Spot",
+    "Healthy",
+    "Leaf Scald",
+    "Rice Blast",
+    "Sheath Blight",
+    "Tungro"
+  ],
+  "n_train": 2941,
+  "n_val": 631,
+  "n_test": 631,
+  "best_val_macro_f1": 0.7942411794446587,
+  "parameters": 4015234,
+  "training_seconds": 1267.4,
+  "model_file_mb": 16.36,
+  "cpu_inference_ms_per_image": 71.1
+}

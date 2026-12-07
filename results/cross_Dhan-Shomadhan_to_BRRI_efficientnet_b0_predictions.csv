@@ -1,0 +1,1357 @@
+path,dataset,true_label,predicted_label,prob_Leaf Scald,prob_Rice Blast,prob_Tungro
+RB_1.jpg,BRRI,Rice Blast,Tungro,0.2406,0.2391,0.5203
+RB_10.jpg,BRRI,Rice Blast,Tungro,0.3266,0.3020,0.3714
+RB_100.jpg,BRRI,Rice Blast,Tungro,0.2612,0.2783,0.4606
+RB_101.jpg,BRRI,Rice Blast,Tungro,0.2415,0.1818,0.5767
+RB_102.jpg,BRRI,Rice Blast,Tungro,0.1883,0.2281,0.5837
+RB_103.jpg,BRRI,Rice Blast,Tungro,0.2298,0.2664,0.5037
+RB_104.jpg,BRRI,Rice Blast,Tungro,0.2453,0.0969,0.6578
+RB_105.jpg,BRRI,Rice Blast,Tungro,0.1770,0.2777,0.5453
+RB_106.jpg,BRRI,Rice Blast,Tungro,0.2447,0.2857,0.4696
+RB_107.jpg,BRRI,Rice Blast,Tungro,0.2883,0.2397,0.4720
+RB_108.jpg,BRRI,Rice Blast,Leaf Scald,0.4468,0.2396,0.3135
+RB_109.jpg,BRRI,Rice Blast,Tungro,0.1306,0.1518,0.7176
+RB_11.jpg,BRRI,Rice Blast,Tungro,0.2612,0.2147,0.5242
+RB_110.jpg,BRRI,Rice Blast,Tungro,0.2924,0.2855,0.4220
+RB_111.jpg,BRRI,Rice Blast,Tungro,0.2980,0.1452,0.5568
+RB_112.jpg,BRRI,Rice Blast,Tungro,0.2391,0.1994,0.5616
+RB_113.jpg,BRRI,Rice Blast,Tungro,0.2732,0.2298,0.4970
+RB_114.jpg,BRRI,Rice Blast,Tungro,0.3371,0.2087,0.4543
+RB_115.jpg,BRRI,Rice Blast,Tungro,0.2841,0.2255,0.4904
+RB_116.jpg,BRRI,Rice Blast,Leaf Scald,0.4572,0.1627,0.3801
+RB_117.jpg,BRRI,Rice Blast,Leaf Scald,0.3991,0.2378,0.3631
+RB_118.jpg,BRRI,Rice Blast,Tungro,0.3232,0.2141,0.4627
+RB_119.jpg,BRRI,Rice Blast,Tungro,0.2296,0.2200,0.5503
+RB_12.jpg,BRRI,Rice Blast,Leaf Scald,0.3516,0.3179,0.3305
+RB_120.jpg,BRRI,Rice Blast,Tungro,0.4014,0.1104,0.4882
+RB_121.jpg,BRRI,Rice Blast,Tungro,0.2451,0.1589,0.5960
+RB_122.jpg,BRRI,Rice Blast,Tungro,0.2561,0.2511,0.4928
+RB_123.jpg,BRRI,Rice Blast,Rice Blast,0.2902,0.5616,0.1482
+RB_124.jpg,BRRI,Rice Blast,Tungro,0.2556,0.3001,0.4443
+RB_125.jpg,BRRI,Rice Blast,Tungro,0.2892,0.2827,0.4280
+RB_126.jpg,BRRI,Rice Blast,Tungro,0.3134,0.2075,0.4791
+RB_127.jpg,BRRI,Rice Blast,Tungro,0.2908,0.1936,0.5156
+RB_128.jpg,BRRI,Rice Blast,Tungro,0.2280,0.2602,0.5118
+RB_129.jpg,BRRI,Rice Blast,Tungro,0.2164,0.2127,0.5710
+RB_13.jpg,BRRI,Rice Blast,Tungro,0.1704,0.0788,0.7508
+RB_130.jpg,BRRI,Rice Blast,Tungro,0.2181,0.1875,0.5944
+RB_131.jpg,BRRI,Rice Blast,Tungro,0.2542,0.1255,0.6203
+RB_132.jpg,BRRI,Rice Blast,Tungro,0.2283,0.1619,0.6098
+RB_133.jpg,BRRI,Rice Blast,Tungro,0.2994,0.1827,0.5180
+RB_134.jpg,BRRI,Rice Blast,Tungro,0.1592,0.0714,0.7694
+RB_135.jpg,BRRI,Rice Blast,Tungro,0.1879,0.0819,0.7301
+RB_136.jpg,BRRI,Rice Blast,Tungro,0.2866,0.2506,0.4628
+RB_137.jpg,BRRI,Rice Blast,Tungro,0.2673,0.1722,0.5605
+RB_138.jpg,BRRI,Rice Blast,Tungro,0.3715,0.1588,0.4696
+RB_139.jpg,BRRI,Rice Blast,Tungro,0.2249,0.1692,0.6059
+RB_14.jpg,BRRI,Rice Blast,Leaf Scald,0.3516,0.3179,0.3305
+RB_140.jpg,BRRI,Rice Blast,Tungro,0.2092,0.1884,0.6024
+RB_141.jpg,BRRI,Rice Blast,Leaf Scald,0.4229,0.2242,0.3530
+RB_142.jpg,BRRI,Rice Blast,Tungro,0.2904,0.1737,0.5359
+RB_143.jpg,BRRI,Rice Blast,Tungro,0.3818,0.2110,0.4072
+RB_144.jpg,BRRI,Rice Blast,Leaf Scald,0.3897,0.2282,0.3821
+RB_145.jpg,BRRI,Rice Blast,Tungro,0.2813,0.3189,0.3998
+RB_146.jpg,BRRI,Rice Blast,Tungro,0.2922,0.1932,0.5146
+RB_147.jpg,BRRI,Rice Blast,Tungro,0.3068,0.2185,0.4747
+RB_148.jpg,BRRI,Rice Blast,Leaf Scald,0.5021,0.1405,0.3574
+RB_149.jpg,BRRI,Rice Blast,Tungro,0.3640,0.1547,0.4813
+RB_15.jpg,BRRI,Rice Blast,Leaf Scald,0.4378,0.1906,0.3716
+RB_150.jpg,BRRI,Rice Blast,Tungro,0.2491,0.2907,0.4602
+RB_151.jpg,BRRI,Rice Blast,Tungro,0.2357,0.3070,0.4573
+RB_152.jpg,BRRI,Rice Blast,Tungro,0.2227,0.2228,0.5544
+RB_153.jpg,BRRI,Rice Blast,Tungro,0.2774,0.3361,0.3864
+RB_154.jpg,BRRI,Rice Blast,Leaf Scald,0.3646,0.3326,0.3028
+RB_155.jpg,BRRI,Rice Blast,Tungro,0.3658,0.1829,0.4513
+RB_156.jpg,BRRI,Rice Blast,Tungro,0.2192,0.3172,0.4636
+RB_157.jpg,BRRI,Rice Blast,Tungro,0.2708,0.1675,0.5617
+RB_158.jpg,BRRI,Rice Blast,Tungro,0.1654,0.0776,0.7570
+RB_159.jpg,BRRI,Rice Blast,Tungro,0.2896,0.2280,0.4824
+RB_16.jpg,BRRI,Rice Blast,Tungro,0.3165,0.2584,0.4250
+RB_160.jpg,BRRI,Rice Blast,Tungro,0.2676,0.1051,0.6273
+RB_161.jpg,BRRI,Rice Blast,Tungro,0.2995,0.2693,0.4312
+RB_162.jpg,BRRI,Rice Blast,Rice Blast,0.3124,0.3560,0.3316
+RB_163.jpg,BRRI,Rice Blast,Tungro,0.2982,0.2407,0.4611
+RB_164.jpg,BRRI,Rice Blast,Tungro,0.3280,0.2202,0.4518
+RB_165.jpg,BRRI,Rice Blast,Tungro,0.3966,0.1798,0.4236
+RB_166.jpg,BRRI,Rice Blast,Tungro,0.3016,0.2345,0.4639
+RB_167.jpg,BRRI,Rice Blast,Tungro,0.3229,0.2800,0.3971
+RB_168.jpg,BRRI,Rice Blast,Tungro,0.3037,0.2336,0.4627
+RB_169.jpg,BRRI,Rice Blast,Leaf Scald,0.3785,0.2596,0.3620
+RB_17.jpg,BRRI,Rice Blast,Tungro,0.2486,0.2153,0.5361
+RB_170.jpg,BRRI,Rice Blast,Tungro,0.3047,0.2349,0.4604
+RB_171.jpg,BRRI,Rice Blast,Tungro,0.3109,0.2577,0.4314
+RB_172.jpg,BRRI,Rice Blast,Tungro,0.3146,0.2131,0.4723
+RB_173.jpg,BRRI,Rice Blast,Tungro,0.2325,0.2262,0.5413
+RB_174.jpg,BRRI,Rice Blast,Rice Blast,0.3101,0.3991,0.2909
+RB_175.jpg,BRRI,Rice Blast,Rice Blast,0.3306,0.3359,0.3335
+RB_176.jpg,BRRI,Rice Blast,Tungro,0.2758,0.2367,0.4875
+RB_177.jpg,BRRI,Rice Blast,Rice Blast,0.3003,0.3518,0.3480
+RB_178.jpg,BRRI,Rice Blast,Tungro,0.1789,0.1660,0.6551
+RB_179.jpg,BRRI,Rice Blast,Tungro,0.2785,0.1914,0.5300
+RB_18.jpg,BRRI,Rice Blast,Tungro,0.3185,0.2056,0.4759
+RB_180.jpg,BRRI,Rice Blast,Tungro,0.2547,0.1058,0.6395
+RB_181.jpg,BRRI,Rice Blast,Tungro,0.2252,0.1733,0.6015
+RB_182.jpg,BRRI,Rice Blast,Tungro,0.2204,0.2506,0.5290
+RB_183.jpg,BRRI,Rice Blast,Tungro,0.3144,0.1782,0.5074
+RB_184.jpg,BRRI,Rice Blast,Tungro,0.2360,0.1316,0.6324
+RB_185.jpg,BRRI,Rice Blast,Tungro,0.3654,0.1172,0.5174
+RB_186.jpg,BRRI,Rice Blast,Tungro,0.2551,0.2421,0.5028
+RB_187.jpg,BRRI,Rice Blast,Tungro,0.2173,0.1930,0.5897
+RB_188.jpg,BRRI,Rice Blast,Tungro,0.1767,0.1240,0.6993
+RB_189.jpg,BRRI,Rice Blast,Tungro,0.1977,0.2355,0.5668
+RB_19.jpg,BRRI,Rice Blast,Tungro,0.3406,0.1841,0.4753
+RB_190.jpg,BRRI,Rice Blast,Tungro,0.2816,0.1591,0.5594
+RB_191.jpg,BRRI,Rice Blast,Tungro,0.2282,0.2235,0.5483
+RB_192.jpg,BRRI,Rice Blast,Tungro,0.3373,0.1476,0.5151
+RB_193.jpg,BRRI,Rice Blast,Tungro,0.2287,0.2625,0.5088
+RB_194.jpg,BRRI,Rice Blast,Tungro,0.2320,0.1738,0.5942
+RB_195.jpg,BRRI,Rice Blast,Tungro,0.3053,0.1990,0.4957
+RB_196.jpg,BRRI,Rice Blast,Tungro,0.3261,0.1286,0.5452
+RB_197.jpg,BRRI,Rice Blast,Tungro,0.3030,0.3189,0.3781
+RB_198.jpg,BRRI,Rice Blast,Tungro,0.2993,0.2712,0.4296
+RB_199.jpg,BRRI,Rice Blast,Tungro,0.2669,0.2851,0.4480
+RB_2.jpg,BRRI,Rice Blast,Tungro,0.2905,0.2135,0.4960
+RB_20.jpg,BRRI,Rice Blast,Tungro,0.2966,0.2671,0.4363
+RB_200.jpg,BRRI,Rice Blast,Tungro,0.2617,0.1558,0.5825
+RB_201.jpg,BRRI,Rice Blast,Tungro,0.2696,0.3277,0.4027
+RB_202.jpg,BRRI,Rice Blast,Tungro,0.2093,0.2902,0.5006
+RB_203.jpg,BRRI,Rice Blast,Tungro,0.3192,0.1795,0.5013
+RB_204.jpg,BRRI,Rice Blast,Tungro,0.3855,0.2025,0.4120
+RB_205.jpg,BRRI,Rice Blast,Tungro,0.3534,0.2414,0.4052
+RB_206.jpg,BRRI,Rice Blast,Tungro,0.2803,0.1378,0.5819
+RB_207.jpg,BRRI,Rice Blast,Tungro,0.4148,0.1677,0.4176
+RB_208.jpg,BRRI,Rice Blast,Tungro,0.3897,0.2057,0.4046
+RB_209.jpg,BRRI,Rice Blast,Tungro,0.2736,0.2459,0.4805
+RB_21.jpg,BRRI,Rice Blast,Tungro,0.2323,0.3007,0.4670
+RB_210.jpg,BRRI,Rice Blast,Tungro,0.3601,0.2326,0.4073
+RB_211.jpg,BRRI,Rice Blast,Tungro,0.2864,0.2059,0.5077
+RB_212.jpg,BRRI,Rice Blast,Tungro,0.2759,0.2036,0.5205
+RB_213.jpg,BRRI,Rice Blast,Rice Blast,0.3068,0.3469,0.3464
+RB_214.jpg,BRRI,Rice Blast,Tungro,0.2401,0.2016,0.5583
+RB_215.jpg,BRRI,Rice Blast,Tungro,0.2454,0.2312,0.5234
+RB_216.jpg,BRRI,Rice Blast,Tungro,0.2826,0.1610,0.5565
+RB_217.jpg,BRRI,Rice Blast,Tungro,0.2207,0.1850,0.5943
+RB_218.jpg,BRRI,Rice Blast,Tungro,0.2170,0.2066,0.5764
+RB_219.jpg,BRRI,Rice Blast,Tungro,0.1990,0.1688,0.6322
+RB_22.jpg,BRRI,Rice Blast,Tungro,0.2653,0.1865,0.5483
+RB_220.jpg,BRRI,Rice Blast,Tungro,0.2731,0.2158,0.5111
+RB_221.jpg,BRRI,Rice Blast,Tungro,0.3371,0.2135,0.4494
+RB_222.jpg,BRRI,Rice Blast,Tungro,0.3513,0.2685,0.3802
+RB_223.jpg,BRRI,Rice Blast,Tungro,0.3010,0.2085,0.4905
+RB_224.jpg,BRRI,Rice Blast,Tungro,0.3039,0.3132,0.3829
+RB_225.jpg,BRRI,Rice Blast,Tungro,0.2011,0.2701,0.5288
+RB_226.jpg,BRRI,Rice Blast,Tungro,0.3666,0.1977,0.4357
+RB_227.jpg,BRRI,Rice Blast,Tungro,0.3283,0.1654,0.5063
+RB_228.jpg,BRRI,Rice Blast,Tungro,0.2173,0.2519,0.5308
+RB_229.jpg,BRRI,Rice Blast,Tungro,0.3188,0.2026,0.4786
+RB_23.jpg,BRRI,Rice Blast,Rice Blast,0.3365,0.3713,0.2922
+RB_230.jpg,BRRI,Rice Blast,Tungro,0.2635,0.2923,0.4442
+RB_231.jpg,BRRI,Rice Blast,Tungro,0.2634,0.2922,0.4445
+RB_232.jpg,BRRI,Rice Blast,Tungro,0.3123,0.1279,0.5598
+RB_233.jpg,BRRI,Rice Blast,Tungro,0.2688,0.1468,0.5844
+RB_234.jpg,BRRI,Rice Blast,Tungro,0.3679,0.1753,0.4568
+RB_235.jpg,BRRI,Rice Blast,Tungro,0.2791,0.1579,0.5631
+RB_236.jpg,BRRI,Rice Blast,Tungro,0.2228,0.1454,0.6318
+RB_237.jpg,BRRI,Rice Blast,Tungro,0.1757,0.1900,0.6342
+RB_238.jpg,BRRI,Rice Blast,Tungro,0.2618,0.3320,0.4062
+RB_239.jpg,BRRI,Rice Blast,Tungro,0.2861,0.2505,0.4634
+RB_24.jpg,BRRI,Rice Blast,Tungro,0.1723,0.1166,0.7111
+RB_240.jpg,BRRI,Rice Blast,Tungro,0.2559,0.1441,0.6000
+RB_241.jpg,BRRI,Rice Blast,Leaf Scald,0.4051,0.2043,0.3906
+RB_242.jpg,BRRI,Rice Blast,Tungro,0.2554,0.1645,0.5801
+RB_243.jpg,BRRI,Rice Blast,Leaf Scald,0.4115,0.2868,0.3016
+RB_244.jpg,BRRI,Rice Blast,Tungro,0.2033,0.2616,0.5351
+RB_245.jpg,BRRI,Rice Blast,Tungro,0.3267,0.1785,0.4948
+RB_246.jpg,BRRI,Rice Blast,Tungro,0.2749,0.1535,0.5716
+RB_247.jpg,BRRI,Rice Blast,Tungro,0.2976,0.1715,0.5310
+RB_248.jpg,BRRI,Rice Blast,Tungro,0.3374,0.2097,0.4528
+RB_249.jpg,BRRI,Rice Blast,Tungro,0.2258,0.2920,0.4822
+RB_25.jpg,BRRI,Rice Blast,Leaf Scald,0.4123,0.2909,0.2967
+RB_250.jpg,BRRI,Rice Blast,Tungro,0.1976,0.1119,0.6904
+RB_251.jpg,BRRI,Rice Blast,Tungro,0.2814,0.2962,0.4224
+RB_252.jpg,BRRI,Rice Blast,Tungro,0.2136,0.1877,0.5987
+RB_253.jpg,BRRI,Rice Blast,Tungro,0.2388,0.1777,0.5836
+RB_254.jpg,BRRI,Rice Blast,Tungro,0.3050,0.2219,0.4730
+RB_255.jpg,BRRI,Rice Blast,Tungro,0.2286,0.2211,0.5503
+RB_256.jpg,BRRI,Rice Blast,Tungro,0.2782,0.1651,0.5567
+RB_257.jpg,BRRI,Rice Blast,Tungro,0.1265,0.1201,0.7533
+RB_258.jpg,BRRI,Rice Blast,Tungro,0.2885,0.2184,0.4931
+RB_259.jpg,BRRI,Rice Blast,Tungro,0.3642,0.1813,0.4545
+RB_26.jpg,BRRI,Rice Blast,Tungro,0.4316,0.1052,0.4632
+RB_260.jpg,BRRI,Rice Blast,Rice Blast,0.3462,0.4157,0.2381
+RB_261.jpg,BRRI,Rice Blast,Tungro,0.2230,0.2485,0.5286
+RB_262.jpg,BRRI,Rice Blast,Tungro,0.2934,0.2778,0.4288
+RB_263.jpg,BRRI,Rice Blast,Tungro,0.2547,0.3679,0.3773
+RB_264.jpg,BRRI,Rice Blast,Rice Blast,0.2082,0.5618,0.2300
+RB_265.jpg,BRRI,Rice Blast,Tungro,0.1974,0.1362,0.6664
+RB_266.jpg,BRRI,Rice Blast,Tungro,0.3336,0.3030,0.3635
+RB_267.jpg,BRRI,Rice Blast,Tungro,0.2841,0.1010,0.6149
+RB_268.jpg,BRRI,Rice Blast,Tungro,0.1327,0.0869,0.7804
+RB_269.jpg,BRRI,Rice Blast,Tungro,0.1500,0.1498,0.7002
+RB_27.jpg,BRRI,Rice Blast,Tungro,0.1705,0.1444,0.6851
+RB_270.jpg,BRRI,Rice Blast,Leaf Scald,0.4336,0.2589,0.3075
+RB_271.jpg,BRRI,Rice Blast,Tungro,0.3607,0.1537,0.4857
+RB_272.jpg,BRRI,Rice Blast,Tungro,0.2686,0.2603,0.4711
+RB_273.jpg,BRRI,Rice Blast,Tungro,0.2416,0.1339,0.6245
+RB_274.jpg,BRRI,Rice Blast,Tungro,0.3186,0.3248,0.3566
+RB_275.jpg,BRRI,Rice Blast,Tungro,0.2775,0.1097,0.6128
+RB_276.jpg,BRRI,Rice Blast,Tungro,0.2853,0.1452,0.5695
+RB_277.jpg,BRRI,Rice Blast,Rice Blast,0.3657,0.5440,0.0903
+RB_278.jpg,BRRI,Rice Blast,Tungro,0.2989,0.2379,0.4632
+RB_279.jpg,BRRI,Rice Blast,Tungro,0.1563,0.0426,0.8011
+RB_28.jpg,BRRI,Rice Blast,Tungro,0.2287,0.2261,0.5452
+RB_280.jpg,BRRI,Rice Blast,Tungro,0.2213,0.1535,0.6252
+RB_281.jpg,BRRI,Rice Blast,Tungro,0.1981,0.2209,0.5810
+RB_282.jpg,BRRI,Rice Blast,Tungro,0.3758,0.2030,0.4212
+RB_283.jpg,BRRI,Rice Blast,Rice Blast,0.1916,0.4861,0.3223
+RB_284.jpg,BRRI,Rice Blast,Tungro,0.2576,0.2021,0.5403
+RB_285.jpg,BRRI,Rice Blast,Tungro,0.1500,0.1498,0.7002
+RB_286.jpg,BRRI,Rice Blast,Tungro,0.3774,0.1389,0.4837
+RB_287.jpg,BRRI,Rice Blast,Tungro,0.2481,0.0793,0.6726
+RB_288.jpg,BRRI,Rice Blast,Tungro,0.2162,0.1212,0.6627
+RB_289.jpg,BRRI,Rice Blast,Rice Blast,0.2641,0.5412,0.1947
+RB_29.jpg,BRRI,Rice Blast,Leaf Scald,0.4974,0.1292,0.3734
+RB_290.jpg,BRRI,Rice Blast,Tungro,0.2723,0.1568,0.5710
+RB_291.jpg,BRRI,Rice Blast,Tungro,0.2714,0.2042,0.5244
+RB_292.jpg,BRRI,Rice Blast,Tungro,0.2494,0.1969,0.5538
+RB_293.jpg,BRRI,Rice Blast,Tungro,0.3618,0.1480,0.4902
+RB_294.jpg,BRRI,Rice Blast,Leaf Scald,0.3824,0.2550,0.3626
+RB_295.jpg,BRRI,Rice Blast,Tungro,0.3008,0.2388,0.4604
+RB_296.jpg,BRRI,Rice Blast,Tungro,0.3121,0.2016,0.4863
+RB_297.jpg,BRRI,Rice Blast,Tungro,0.2614,0.2051,0.5335
+RB_298.jpg,BRRI,Rice Blast,Tungro,0.2821,0.2385,0.4794
+RB_299.jpg,BRRI,Rice Blast,Tungro,0.2733,0.2152,0.5115
+RB_3.jpg,BRRI,Rice Blast,Tungro,0.3473,0.1104,0.5424
+RB_30.jpg,BRRI,Rice Blast,Tungro,0.2726,0.2779,0.4495
+RB_300.jpg,BRRI,Rice Blast,Tungro,0.2245,0.2624,0.5131
+RB_301.jpg,BRRI,Rice Blast,Tungro,0.2389,0.2332,0.5279
+RB_302.jpg,BRRI,Rice Blast,Tungro,0.2443,0.1994,0.5563
+RB_303.jpg,BRRI,Rice Blast,Tungro,0.2691,0.1312,0.5997
+RB_304.jpg,BRRI,Rice Blast,Tungro,0.2660,0.1283,0.6057
+RB_305.jpg,BRRI,Rice Blast,Tungro,0.2550,0.1260,0.6190
+RB_306.jpg,BRRI,Rice Blast,Tungro,0.2151,0.1881,0.5967
+RB_307.jpg,BRRI,Rice Blast,Tungro,0.2480,0.1805,0.5715
+RB_308.jpg,BRRI,Rice Blast,Tungro,0.2542,0.2766,0.4691
+RB_309.jpg,BRRI,Rice Blast,Tungro,0.2440,0.2276,0.5284
+RB_31.jpg,BRRI,Rice Blast,Tungro,0.2810,0.1375,0.5814
+RB_310.jpg,BRRI,Rice Blast,Tungro,0.2656,0.3071,0.4273
+RB_311.jpg,BRRI,Rice Blast,Tungro,0.2514,0.2266,0.5220
+RB_312.jpg,BRRI,Rice Blast,Tungro,0.4015,0.1496,0.4489
+RB_313.jpg,BRRI,Rice Blast,Leaf Scald,0.4478,0.1849,0.3673
+RB_314.jpg,BRRI,Rice Blast,Tungro,0.3092,0.2420,0.4488
+RB_315.jpg,BRRI,Rice Blast,Tungro,0.3284,0.1336,0.5380
+RB_316.jpg,BRRI,Rice Blast,Tungro,0.3197,0.2097,0.4706
+RB_317.jpg,BRRI,Rice Blast,Tungro,0.2146,0.1359,0.6496
+RB_318.jpg,BRRI,Rice Blast,Tungro,0.3414,0.1869,0.4717
+RB_319.jpg,BRRI,Rice Blast,Tungro,0.3130,0.1483,0.5386
+RB_32.jpg,BRRI,Rice Blast,Tungro,0.2140,0.3532,0.4327
+RB_320.jpg,BRRI,Rice Blast,Tungro,0.2804,0.1866,0.5331
+RB_321.jpg,BRRI,Rice Blast,Tungro,0.2932,0.3446,0.3623
+RB_322.jpg,BRRI,Rice Blast,Tungro,0.3509,0.1633,0.4858
+RB_323.jpg,BRRI,Rice Blast,Tungro,0.2073,0.1814,0.6113
+RB_324.jpg,BRRI,Rice Blast,Tungro,0.2408,0.1919,0.5673
+RB_325.jpg,BRRI,Rice Blast,Tungro,0.2888,0.1599,0.5513
+RB_326.jpg,BRRI,Rice Blast,Tungro,0.1917,0.1123,0.6960
+RB_327.jpg,BRRI,Rice Blast,Tungro,0.2625,0.1722,0.5653
+RB_328.jpg,BRRI,Rice Blast,Tungro,0.3077,0.1985,0.4938
+RB_329.jpg,BRRI,Rice Blast,Tungro,0.2688,0.1919,0.5393
+RB_33.jpg,BRRI,Rice Blast,Tungro,0.2730,0.3417,0.3853
+RB_330.jpg,BRRI,Rice Blast,Tungro,0.2322,0.2542,0.5136
+RB_331.jpg,BRRI,Rice Blast,Tungro,0.3557,0.1429,0.5014
+RB_332.jpg,BRRI,Rice Blast,Tungro,0.3043,0.1806,0.5151
+RB_333.jpg,BRRI,Rice Blast,Tungro,0.1993,0.1883,0.6124
+RB_334.jpg,BRRI,Rice Blast,Tungro,0.0727,0.0597,0.8675
+RB_335.jpg,BRRI,Rice Blast,Tungro,0.1852,0.2598,0.5550
+RB_336.jpg,BRRI,Rice Blast,Leaf Scald,0.4021,0.2407,0.3573
+RB_337.jpg,BRRI,Rice Blast,Tungro,0.1451,0.1455,0.7094
+RB_338.jpg,BRRI,Rice Blast,Tungro,0.2043,0.2298,0.5658
+RB_339.jpg,BRRI,Rice Blast,Tungro,0.3193,0.3358,0.3449
+RB_34.jpg,BRRI,Rice Blast,Tungro,0.3335,0.1259,0.5405
+RB_340.jpg,BRRI,Rice Blast,Leaf Scald,0.4395,0.1871,0.3735
+RB_341.jpg,BRRI,Rice Blast,Leaf Scald,0.5560,0.2078,0.2362
+RB_342.jpg,BRRI,Rice Blast,Tungro,0.2887,0.2511,0.4601
+RB_343.jpg,BRRI,Rice Blast,Tungro,0.2530,0.2103,0.5367
+RB_344.jpg,BRRI,Rice Blast,Tungro,0.3449,0.1498,0.5054
+RB_345.jpg,BRRI,Rice Blast,Rice Blast,0.2768,0.3737,0.3495
+RB_346.jpg,BRRI,Rice Blast,Tungro,0.3490,0.2132,0.4378
+RB_347.jpg,BRRI,Rice Blast,Tungro,0.2483,0.2125,0.5392
+RB_348.jpg,BRRI,Rice Blast,Tungro,0.2710,0.2157,0.5133
+RB_349.jpg,BRRI,Rice Blast,Tungro,0.3718,0.1964,0.4318
+RB_35.jpg,BRRI,Rice Blast,Tungro,0.1905,0.1346,0.6749
+RB_350.jpg,BRRI,Rice Blast,Tungro,0.3303,0.2948,0.3750
+RB_351.jpg,BRRI,Rice Blast,Tungro,0.2208,0.1951,0.5841
+RB_352.jpg,BRRI,Rice Blast,Tungro,0.2952,0.2424,0.4623
+RB_353.jpg,BRRI,Rice Blast,Tungro,0.2598,0.2335,0.5067
+RB_354.jpg,BRRI,Rice Blast,Leaf Scald,0.4355,0.1881,0.3764
+RB_355.jpg,BRRI,Rice Blast,Tungro,0.3469,0.2847,0.3685
+RB_356.jpg,BRRI,Rice Blast,Tungro,0.3063,0.2893,0.4044
+RB_357.jpg,BRRI,Rice Blast,Tungro,0.2467,0.2025,0.5508
+RB_358.jpg,BRRI,Rice Blast,Tungro,0.3317,0.2089,0.4595
+RB_359.jpg,BRRI,Rice Blast,Tungro,0.2712,0.2878,0.4410
+RB_36.jpg,BRRI,Rice Blast,Tungro,0.2980,0.1771,0.5249
+RB_360.jpg,BRRI,Rice Blast,Tungro,0.2655,0.3232,0.4113
+RB_361.jpg,BRRI,Rice Blast,Tungro,0.2129,0.2193,0.5677
+RB_362.jpg,BRRI,Rice Blast,Tungro,0.3258,0.2496,0.4246
+RB_363.jpg,BRRI,Rice Blast,Leaf Scald,0.3725,0.2616,0.3660
+RB_364.jpg,BRRI,Rice Blast,Tungro,0.3535,0.2445,0.4020
+RB_365.jpg,BRRI,Rice Blast,Tungro,0.3281,0.3339,0.3380
+RB_366.jpg,BRRI,Rice Blast,Tungro,0.2513,0.1078,0.6409
+RB_367.jpg,BRRI,Rice Blast,Rice Blast,0.3263,0.3542,0.3195
+RB_368.jpg,BRRI,Rice Blast,Tungro,0.1627,0.0748,0.7625
+RB_369.jpg,BRRI,Rice Blast,Tungro,0.2822,0.2051,0.5127
+RB_37.jpg,BRRI,Rice Blast,Leaf Scald,0.4833,0.2710,0.2457
+RB_370.jpg,BRRI,Rice Blast,Tungro,0.2714,0.1716,0.5570
+RB_371.jpg,BRRI,Rice Blast,Tungro,0.2831,0.2418,0.4751
+RB_372.jpg,BRRI,Rice Blast,Tungro,0.2570,0.2193,0.5237
+RB_373.jpg,BRRI,Rice Blast,Tungro,0.2874,0.2214,0.4912
+RB_374.jpg,BRRI,Rice Blast,Tungro,0.3460,0.2791,0.3749
+RB_375.jpg,BRRI,Rice Blast,Tungro,0.2338,0.1693,0.5969
+RB_376.jpg,BRRI,Rice Blast,Tungro,0.3751,0.1532,0.4717
+RB_377.jpg,BRRI,Rice Blast,Tungro,0.2605,0.2694,0.4700
+RB_378.jpg,BRRI,Rice Blast,Leaf Scald,0.4136,0.2154,0.3711
+RB_379.jpg,BRRI,Rice Blast,Tungro,0.3602,0.1971,0.4427
+RB_38.jpg,BRRI,Rice Blast,Tungro,0.2278,0.3764,0.3958
+RB_380.jpg,BRRI,Rice Blast,Tungro,0.3006,0.2498,0.4496
+RB_381.jpg,BRRI,Rice Blast,Tungro,0.1913,0.1687,0.6400
+RB_382.jpg,BRRI,Rice Blast,Tungro,0.2360,0.1751,0.5888
+RB_383.jpg,BRRI,Rice Blast,Tungro,0.3594,0.2751,0.3655
+RB_384.jpg,BRRI,Rice Blast,Tungro,0.2061,0.1206,0.6733
+RB_385.jpg,BRRI,Rice Blast,Tungro,0.3996,0.1681,0.4323
+RB_386.jpg,BRRI,Rice Blast,Tungro,0.2974,0.2060,0.4966
+RB_387.jpg,BRRI,Rice Blast,Tungro,0.2565,0.2438,0.4998
+RB_388.jpg,BRRI,Rice Blast,Tungro,0.2923,0.2643,0.4434
+RB_389.jpg,BRRI,Rice Blast,Tungro,0.3300,0.1472,0.5228
+RB_39.jpg,BRRI,Rice Blast,Tungro,0.2222,0.3191,0.4587
+RB_390.jpg,BRRI,Rice Blast,Tungro,0.3179,0.2065,0.4757
+RB_391.jpg,BRRI,Rice Blast,Tungro,0.2497,0.2877,0.4626
+RB_392.jpg,BRRI,Rice Blast,Tungro,0.2394,0.2219,0.5387
+RB_393.jpg,BRRI,Rice Blast,Tungro,0.2456,0.2178,0.5366
+RB_394.jpg,BRRI,Rice Blast,Tungro,0.2878,0.3133,0.3988
+RB_395.jpg,BRRI,Rice Blast,Tungro,0.2741,0.1615,0.5644
+RB_396.jpg,BRRI,Rice Blast,Tungro,0.3206,0.2521,0.4273
+RB_397.jpg,BRRI,Rice Blast,Tungro,0.1967,0.1076,0.6958
+RB_398.jpg,BRRI,Rice Blast,Tungro,0.2766,0.1481,0.5753
+RB_399.jpg,BRRI,Rice Blast,Tungro,0.2335,0.2978,0.4688
+RB_4.jpg,BRRI,Rice Blast,Leaf Scald,0.4989,0.2087,0.2924
+RB_40.jpg,BRRI,Rice Blast,Tungro,0.3059,0.1547,0.5394
+RB_400.jpg,BRRI,Rice Blast,Tungro,0.2710,0.1691,0.5598
+RB_401.jpg,BRRI,Rice Blast,Tungro,0.2484,0.1400,0.6116
+RB_402.jpg,BRRI,Rice Blast,Tungro,0.2273,0.3001,0.4726
+RB_403.jpg,BRRI,Rice Blast,Tungro,0.2481,0.1918,0.5600
+RB_404.jpg,BRRI,Rice Blast,Tungro,0.2161,0.2947,0.4891
+RB_405.jpg,BRRI,Rice Blast,Tungro,0.3201,0.1796,0.5002
+RB_406.jpg,BRRI,Rice Blast,Tungro,0.1767,0.2292,0.5941
+RB_407.jpg,BRRI,Rice Blast,Tungro,0.3101,0.1950,0.4950
+RB_408.jpg,BRRI,Rice Blast,Tungro,0.3045,0.2288,0.4667
+RB_409.jpg,BRRI,Rice Blast,Tungro,0.2689,0.3184,0.4127
+RB_41.jpg,BRRI,Rice Blast,Tungro,0.3399,0.1503,0.5099
+RB_410.jpg,BRRI,Rice Blast,Tungro,0.3662,0.2649,0.3689
+RB_411.jpg,BRRI,Rice Blast,Tungro,0.3229,0.1483,0.5288
+RB_412.jpg,BRRI,Rice Blast,Tungro,0.2974,0.2455,0.4572
+RB_413.jpg,BRRI,Rice Blast,Tungro,0.2747,0.2949,0.4304
+RB_414.jpg,BRRI,Rice Blast,Tungro,0.3425,0.1939,0.4636
+RB_415.jpg,BRRI,Rice Blast,Tungro,0.3083,0.1948,0.4969
+RB_416.jpg,BRRI,Rice Blast,Tungro,0.2627,0.1208,0.6165
+RB_417.jpg,BRRI,Rice Blast,Tungro,0.2293,0.1150,0.6557
+RB_418.jpg,BRRI,Rice Blast,Tungro,0.2043,0.2276,0.5682
+RB_419.jpg,BRRI,Rice Blast,Tungro,0.2013,0.2300,0.5688
+RB_42.jpg,BRRI,Rice Blast,Tungro,0.2395,0.0756,0.6849
+RB_420.jpg,BRRI,Rice Blast,Tungro,0.3835,0.1901,0.4264
+RB_421.jpg,BRRI,Rice Blast,Tungro,0.2684,0.1572,0.5744
+RB_422.jpg,BRRI,Rice Blast,Tungro,0.3803,0.2190,0.4007
+RB_423.jpg,BRRI,Rice Blast,Tungro,0.2542,0.1817,0.5641
+RB_424.jpg,BRRI,Rice Blast,Leaf Scald,0.4085,0.2146,0.3769
+RB_425.jpg,BRRI,Rice Blast,Tungro,0.2547,0.3113,0.4340
+RB_426.jpg,BRRI,Rice Blast,Tungro,0.3210,0.1786,0.5004
+RB_427.jpg,BRRI,Rice Blast,Tungro,0.3052,0.1648,0.5300
+RB_428.jpg,BRRI,Rice Blast,Tungro,0.1984,0.2304,0.5712
+RB_429.jpg,BRRI,Rice Blast,Tungro,0.3406,0.2716,0.3878
+RB_43.jpg,BRRI,Rice Blast,Tungro,0.2984,0.3164,0.3852
+RB_430.jpg,BRRI,Rice Blast,Tungro,0.2161,0.1292,0.6547
+RB_431.jpg,BRRI,Rice Blast,Tungro,0.2407,0.2447,0.5146
+RB_432.jpg,BRRI,Rice Blast,Rice Blast,0.2596,0.3893,0.3511
+RB_433.jpg,BRRI,Rice Blast,Tungro,0.2755,0.2361,0.4883
+RB_434.jpg,BRRI,Rice Blast,Tungro,0.2607,0.2050,0.5343
+RB_435.jpg,BRRI,Rice Blast,Tungro,0.2013,0.2300,0.5688
+RB_436.jpg,BRRI,Rice Blast,Tungro,0.2719,0.2508,0.4772
+RB_437.jpg,BRRI,Rice Blast,Tungro,0.2511,0.2678,0.4810
+RB_438.jpg,BRRI,Rice Blast,Tungro,0.2150,0.1692,0.6158
+RB_439.jpg,BRRI,Rice Blast,Tungro,0.2393,0.2148,0.5459
+RB_44.jpg,BRRI,Rice Blast,Tungro,0.1766,0.3718,0.4515
+RB_440.jpg,BRRI,Rice Blast,Tungro,0.2851,0.1857,0.5292
+RB_441.jpg,BRRI,Rice Blast,Tungro,0.3073,0.1752,0.5175
+RB_442.jpg,BRRI,Rice Blast,Tungro,0.2914,0.1956,0.5130
+RB_443.jpg,BRRI,Rice Blast,Tungro,0.3155,0.2149,0.4696
+RB_444.jpg,BRRI,Rice Blast,Tungro,0.2213,0.1535,0.6252
+RB_445.jpg,BRRI,Rice Blast,Tungro,0.3247,0.2346,0.4407
+RB_446.jpg,BRRI,Rice Blast,Tungro,0.2580,0.1705,0.5715
+RB_447.jpg,BRRI,Rice Blast,Tungro,0.2599,0.1221,0.6180
+RB_448.jpg,BRRI,Rice Blast,Tungro,0.2329,0.2883,0.4788
+RB_449.jpg,BRRI,Rice Blast,Tungro,0.3813,0.2132,0.4055
+RB_45.jpg,BRRI,Rice Blast,Tungro,0.1720,0.1438,0.6842
+RB_450.jpg,BRRI,Rice Blast,Tungro,0.3245,0.2698,0.4058
+RB_451.jpg,BRRI,Rice Blast,Tungro,0.3734,0.2272,0.3993
+RB_452.jpg,BRRI,Rice Blast,Tungro,0.1926,0.1073,0.7001
+RB_453.jpg,BRRI,Rice Blast,Tungro,0.2717,0.2204,0.5079
+RB_454.jpg,BRRI,Rice Blast,Tungro,0.3173,0.2059,0.4768
+RB_455.jpg,BRRI,Rice Blast,Tungro,0.2578,0.2711,0.4711
+RB_456.jpg,BRRI,Rice Blast,Tungro,0.2373,0.1728,0.5899
+RB_457.jpg,BRRI,Rice Blast,Tungro,0.2043,0.1650,0.6306
+RB_458.jpg,BRRI,Rice Blast,Tungro,0.2831,0.2761,0.4408
+RB_459.jpg,BRRI,Rice Blast,Tungro,0.2613,0.2462,0.4925
+RB_46.jpg,BRRI,Rice Blast,Tungro,0.2295,0.0741,0.6965
+RB_460.jpg,BRRI,Rice Blast,Tungro,0.2823,0.1892,0.5284
+RB_461.jpg,BRRI,Rice Blast,Tungro,0.2147,0.2086,0.5767
+RB_462.jpg,BRRI,Rice Blast,Tungro,0.2141,0.2749,0.5110
+RB_463.jpg,BRRI,Rice Blast,Tungro,0.2550,0.1829,0.5621
+RB_464.jpg,BRRI,Rice Blast,Tungro,0.2619,0.1899,0.5483
+RB_465.jpg,BRRI,Rice Blast,Tungro,0.2665,0.2537,0.4797
+RB_466.jpg,BRRI,Rice Blast,Tungro,0.3597,0.2143,0.4260
+RB_467.jpg,BRRI,Rice Blast,Rice Blast,0.2206,0.6042,0.1752
+RB_468.jpg,BRRI,Rice Blast,Tungro,0.2978,0.3123,0.3900
+RB_469.jpg,BRRI,Rice Blast,Tungro,0.2087,0.2391,0.5522
+RB_47.jpg,BRRI,Rice Blast,Tungro,0.3260,0.2765,0.3975
+RB_470.jpg,BRRI,Rice Blast,Tungro,0.3158,0.1594,0.5248
+RB_471.jpg,BRRI,Rice Blast,Tungro,0.3125,0.1745,0.5130
+RB_472.jpg,BRRI,Rice Blast,Tungro,0.2648,0.1332,0.6020
+RB_473.jpg,BRRI,Rice Blast,Tungro,0.3142,0.3117,0.3740
+RB_474.jpg,BRRI,Rice Blast,Tungro,0.2834,0.2310,0.4856
+RB_475.jpg,BRRI,Rice Blast,Tungro,0.2673,0.3104,0.4222
+RB_476.jpg,BRRI,Rice Blast,Tungro,0.3267,0.1892,0.4841
+RB_477.jpg,BRRI,Rice Blast,Tungro,0.3240,0.1205,0.5555
+RB_478.jpg,BRRI,Rice Blast,Tungro,0.3410,0.2646,0.3944
+RB_479.jpg,BRRI,Rice Blast,Tungro,0.3486,0.1482,0.5032
+RB_48.jpg,BRRI,Rice Blast,Tungro,0.3073,0.3245,0.3682
+RB_480.jpg,BRRI,Rice Blast,Rice Blast,0.3040,0.3907,0.3053
+RB_481.jpg,BRRI,Rice Blast,Tungro,0.3146,0.1014,0.5840
+RB_482.jpg,BRRI,Rice Blast,Tungro,0.3401,0.2144,0.4455
+RB_483.jpg,BRRI,Rice Blast,Tungro,0.2918,0.3315,0.3767
+RB_484.jpg,BRRI,Rice Blast,Tungro,0.2639,0.1478,0.5883
+RB_485.jpg,BRRI,Rice Blast,Tungro,0.2744,0.2928,0.4328
+RB_486.jpg,BRRI,Rice Blast,Tungro,0.2373,0.1728,0.5899
+RB_487.jpg,BRRI,Rice Blast,Tungro,0.2699,0.2296,0.5006
+RB_488.jpg,BRRI,Rice Blast,Tungro,0.3131,0.1560,0.5309
+RB_489.jpg,BRRI,Rice Blast,Tungro,0.3833,0.1782,0.4385
+RB_49.jpg,BRRI,Rice Blast,Tungro,0.1626,0.2070,0.6304
+RB_490.jpg,BRRI,Rice Blast,Tungro,0.3052,0.1365,0.5583
+RB_491.jpg,BRRI,Rice Blast,Tungro,0.2852,0.1455,0.5693
+RB_492.jpg,BRRI,Rice Blast,Tungro,0.2267,0.1671,0.6063
+RB_493.jpg,BRRI,Rice Blast,Tungro,0.2833,0.1480,0.5687
+RB_494.jpg,BRRI,Rice Blast,Tungro,0.2781,0.1168,0.6051
+RB_495.jpg,BRRI,Rice Blast,Tungro,0.3164,0.1971,0.4864
+RB_496.jpg,BRRI,Rice Blast,Tungro,0.2333,0.1080,0.6586
+RB_497.jpg,BRRI,Rice Blast,Tungro,0.2869,0.2073,0.5059
+RB_498.jpg,BRRI,Rice Blast,Tungro,0.2660,0.2913,0.4427
+RB_499.jpg,BRRI,Rice Blast,Tungro,0.1849,0.2495,0.5656
+RB_5.jpg,BRRI,Rice Blast,Tungro,0.3021,0.1523,0.5457
+RB_50.jpg,BRRI,Rice Blast,Tungro,0.1620,0.2096,0.6284
+RB_500.jpg,BRRI,Rice Blast,Tungro,0.3450,0.1048,0.5503
+RB_501.jpg,BRRI,Rice Blast,Tungro,0.1281,0.0726,0.7993
+RB_502.jpg,BRRI,Rice Blast,Tungro,0.2379,0.1899,0.5722
+RB_503.jpg,BRRI,Rice Blast,Tungro,0.3327,0.2587,0.4086
+RB_504.jpg,BRRI,Rice Blast,Leaf Scald,0.4069,0.2182,0.3749
+RB_505.jpg,BRRI,Rice Blast,Tungro,0.2930,0.1844,0.5227
+RB_506.jpg,BRRI,Rice Blast,Tungro,0.3389,0.1721,0.4891
+RB_507.jpg,BRRI,Rice Blast,Tungro,0.3203,0.1663,0.5134
+RB_508.jpg,BRRI,Rice Blast,Tungro,0.3201,0.2911,0.3887
+RB_509.jpg,BRRI,Rice Blast,Tungro,0.2727,0.2198,0.5075
+RB_51.jpg,BRRI,Rice Blast,Tungro,0.2713,0.3631,0.3656
+RB_510.jpg,BRRI,Rice Blast,Rice Blast,0.2266,0.3934,0.3800
+RB_511.jpg,BRRI,Rice Blast,Tungro,0.2205,0.1206,0.6589
+RB_512.jpg,BRRI,Rice Blast,Tungro,0.3722,0.1914,0.4364
+RB_513.jpg,BRRI,Rice Blast,Leaf Scald,0.3644,0.2998,0.3358
+RB_514.jpg,BRRI,Rice Blast,Tungro,0.2143,0.1422,0.6435
+RB_515.jpg,BRRI,Rice Blast,Tungro,0.1700,0.1789,0.6511
+RB_516.jpg,BRRI,Rice Blast,Tungro,0.2713,0.1119,0.6168
+RB_517.jpg,BRRI,Rice Blast,Tungro,0.2405,0.3281,0.4314
+RB_518.jpg,BRRI,Rice Blast,Tungro,0.2836,0.3462,0.3702
+RB_519.jpg,BRRI,Rice Blast,Tungro,0.2868,0.1775,0.5357
+RB_52.jpg,BRRI,Rice Blast,Tungro,0.2773,0.0977,0.6250
+RB_520.jpg,BRRI,Rice Blast,Tungro,0.3545,0.1870,0.4586
+RB_521.jpg,BRRI,Rice Blast,Tungro,0.2787,0.1929,0.5284
+RB_522.jpg,BRRI,Rice Blast,Tungro,0.2844,0.2395,0.4760
+RB_523.jpg,BRRI,Rice Blast,Tungro,0.3605,0.1710,0.4685
+RB_524.jpg,BRRI,Rice Blast,Tungro,0.3943,0.1210,0.4848
+RB_525.jpg,BRRI,Rice Blast,Tungro,0.3086,0.2145,0.4769
+RB_526.jpg,BRRI,Rice Blast,Tungro,0.2344,0.2657,0.4999
+RB_527.jpg,BRRI,Rice Blast,Tungro,0.2874,0.1344,0.5782
+RB_528.jpg,BRRI,Rice Blast,Tungro,0.3454,0.1559,0.4987
+RB_529.jpg,BRRI,Rice Blast,Tungro,0.2977,0.1362,0.5661
+RB_53.jpg,BRRI,Rice Blast,Tungro,0.3116,0.3072,0.3811
+RB_530.jpg,BRRI,Rice Blast,Tungro,0.2799,0.1640,0.5561
+RB_531.jpg,BRRI,Rice Blast,Tungro,0.1968,0.2082,0.5950
+RB_532.jpg,BRRI,Rice Blast,Tungro,0.2606,0.1880,0.5514
+RB_533.jpg,BRRI,Rice Blast,Tungro,0.1947,0.1304,0.6749
+RB_534.jpg,BRRI,Rice Blast,Tungro,0.2568,0.1811,0.5621
+RB_535.jpg,BRRI,Rice Blast,Tungro,0.3191,0.1592,0.5216
+RB_536.jpg,BRRI,Rice Blast,Tungro,0.2143,0.1630,0.6227
+RB_537.jpg,BRRI,Rice Blast,Tungro,0.3378,0.1624,0.4998
+RB_538.jpg,BRRI,Rice Blast,Tungro,0.2325,0.2571,0.5104
+RB_539.jpg,BRRI,Rice Blast,Tungro,0.3934,0.1987,0.4079
+RB_54.jpg,BRRI,Rice Blast,Tungro,0.2872,0.3291,0.3837
+RB_540.jpg,BRRI,Rice Blast,Tungro,0.3673,0.2187,0.4140
+RB_541.jpg,BRRI,Rice Blast,Tungro,0.2597,0.3513,0.3890
+RB_542.jpg,BRRI,Rice Blast,Tungro,0.2338,0.1413,0.6248
+RB_543.jpg,BRRI,Rice Blast,Tungro,0.2705,0.1176,0.6120
+RB_544.jpg,BRRI,Rice Blast,Tungro,0.1529,0.0943,0.7528
+RB_545.jpg,BRRI,Rice Blast,Tungro,0.1924,0.2472,0.5603
+RB_546.jpg,BRRI,Rice Blast,Tungro,0.2953,0.2471,0.4576
+RB_547.jpg,BRRI,Rice Blast,Tungro,0.2512,0.2724,0.4764
+RB_548.jpg,BRRI,Rice Blast,Tungro,0.3071,0.1829,0.5100
+RB_549.jpg,BRRI,Rice Blast,Rice Blast,0.2712,0.3834,0.3454
+RB_55.jpg,BRRI,Rice Blast,Tungro,0.2694,0.3467,0.3839
+RB_550.jpg,BRRI,Rice Blast,Tungro,0.3323,0.2384,0.4293
+RB_551.jpg,BRRI,Rice Blast,Tungro,0.1605,0.0781,0.7615
+RB_552.jpg,BRRI,Rice Blast,Tungro,0.3366,0.2490,0.4145
+RB_553.jpg,BRRI,Rice Blast,Tungro,0.2547,0.1363,0.6091
+RB_554.jpg,BRRI,Rice Blast,Tungro,0.2643,0.1289,0.6068
+RB_555.jpg,BRRI,Rice Blast,Tungro,0.1759,0.1961,0.6280
+RB_556.jpg,BRRI,Rice Blast,Tungro,0.3059,0.1691,0.5250
+RB_557.jpg,BRRI,Rice Blast,Leaf Scald,0.4506,0.1750,0.3744
+RB_558.jpg,BRRI,Rice Blast,Tungro,0.1950,0.1617,0.6433
+RB_559.jpg,BRRI,Rice Blast,Tungro,0.3083,0.1969,0.4947
+RB_56.jpg,BRRI,Rice Blast,Tungro,0.3387,0.2215,0.4398
+RB_560.jpg,BRRI,Rice Blast,Tungro,0.3203,0.1626,0.5171
+RB_561.jpg,BRRI,Rice Blast,Leaf Scald,0.4293,0.2574,0.3133
+RB_562.jpg,BRRI,Rice Blast,Tungro,0.2835,0.1687,0.5477
+RB_563.jpg,BRRI,Rice Blast,Tungro,0.2202,0.1268,0.6530
+RB_564.jpg,BRRI,Rice Blast,Tungro,0.3776,0.1504,0.4720
+RB_565.jpg,BRRI,Rice Blast,Tungro,0.2356,0.2188,0.5456
+RB_566.jpg,BRRI,Rice Blast,Tungro,0.3324,0.2412,0.4264
+RB_567.jpg,BRRI,Rice Blast,Tungro,0.1608,0.1114,0.7278
+RB_568.jpg,BRRI,Rice Blast,Tungro,0.1976,0.2623,0.5401
+RB_569.jpg,BRRI,Rice Blast,Tungro,0.2015,0.1464,0.6521
+RB_57.jpg,BRRI,Rice Blast,Tungro,0.1888,0.1007,0.7105
+RB_570.jpg,BRRI,Rice Blast,Tungro,0.2914,0.2773,0.4313
+RB_571.jpg,BRRI,Rice Blast,Tungro,0.2315,0.1738,0.5947
+RB_572.jpg,BRRI,Rice Blast,Tungro,0.3243,0.2121,0.4636
+RB_573.jpg,BRRI,Rice Blast,Tungro,0.2318,0.1548,0.6134
+RB_574.jpg,BRRI,Rice Blast,Tungro,0.2536,0.2597,0.4867
+RB_575.jpg,BRRI,Rice Blast,Tungro,0.2337,0.1085,0.6578
+RB_576.jpg,BRRI,Rice Blast,Tungro,0.3320,0.1354,0.5326
+RB_577.jpg,BRRI,Rice Blast,Tungro,0.2700,0.1635,0.5665
+RB_578.jpg,BRRI,Rice Blast,Tungro,0.2710,0.2104,0.5186
+RB_579.jpg,BRRI,Rice Blast,Tungro,0.1800,0.2172,0.6028
+RB_58.jpg,BRRI,Rice Blast,Tungro,0.2994,0.3037,0.3968
+RB_580.jpg,BRRI,Rice Blast,Tungro,0.2613,0.1268,0.6119
+RB_581.jpg,BRRI,Rice Blast,Leaf Scald,0.3683,0.3335,0.2982
+RB_582.jpg,BRRI,Rice Blast,Tungro,0.2222,0.2045,0.5733
+RB_583.jpg,BRRI,Rice Blast,Tungro,0.2923,0.2673,0.4404
+RB_584.jpg,BRRI,Rice Blast,Tungro,0.3427,0.2803,0.3770
+RB_585.jpg,BRRI,Rice Blast,Leaf Scald,0.4145,0.2813,0.3042
+RB_586.jpg,BRRI,Rice Blast,Tungro,0.2601,0.2961,0.4438
+RB_587.jpg,BRRI,Rice Blast,Tungro,0.3984,0.1962,0.4054
+RB_588.jpg,BRRI,Rice Blast,Tungro,0.3691,0.1517,0.4792
+RB_589.jpg,BRRI,Rice Blast,Tungro,0.3142,0.1943,0.4915
+RB_59.jpg,BRRI,Rice Blast,Tungro,0.3841,0.1777,0.4382
+RB_590.jpg,BRRI,Rice Blast,Tungro,0.2730,0.2855,0.4415
+RB_591.jpg,BRRI,Rice Blast,Tungro,0.2585,0.2406,0.5009
+RB_592.jpg,BRRI,Rice Blast,Tungro,0.1627,0.4015,0.4358
+RB_593.jpg,BRRI,Rice Blast,Tungro,0.3134,0.1125,0.5742
+RB_594.jpg,BRRI,Rice Blast,Tungro,0.2700,0.1635,0.5665
+RB_595.jpg,BRRI,Rice Blast,Tungro,0.2582,0.2778,0.4640
+RB_596.jpg,BRRI,Rice Blast,Tungro,0.1627,0.4015,0.4358
+RB_597.jpg,BRRI,Rice Blast,Tungro,0.2706,0.1484,0.5810
+RB_598.jpg,BRRI,Rice Blast,Tungro,0.2150,0.1148,0.6703
+RB_599.jpg,BRRI,Rice Blast,Tungro,0.3019,0.1806,0.5176
+RB_6.jpg,BRRI,Rice Blast,Leaf Scald,0.3593,0.3577,0.2830
+RB_60.jpg,BRRI,Rice Blast,Leaf Scald,0.3707,0.3169,0.3124
+RB_600.jpg,BRRI,Rice Blast,Tungro,0.2587,0.2183,0.5230
+RB_601.jpg,BRRI,Rice Blast,Tungro,0.2152,0.0994,0.6855
+RB_602.jpg,BRRI,Rice Blast,Tungro,0.2379,0.1887,0.5734
+RB_603.jpg,BRRI,Rice Blast,Tungro,0.3677,0.2618,0.3705
+RB_604.jpg,BRRI,Rice Blast,Tungro,0.3631,0.2691,0.3678
+RB_605.jpg,BRRI,Rice Blast,Tungro,0.3485,0.1307,0.5208
+RB_606.jpg,BRRI,Rice Blast,Tungro,0.1432,0.1176,0.7392
+RB_607.jpg,BRRI,Rice Blast,Tungro,0.2640,0.2289,0.5071
+RB_608.jpg,BRRI,Rice Blast,Tungro,0.2967,0.2394,0.4640
+RB_609.jpg,BRRI,Rice Blast,Tungro,0.2498,0.1177,0.6324
+RB_61.jpg,BRRI,Rice Blast,Tungro,0.2795,0.3158,0.4047
+RB_610.jpg,BRRI,Rice Blast,Tungro,0.2270,0.1600,0.6130
+RB_611.jpg,BRRI,Rice Blast,Leaf Scald,0.3802,0.2584,0.3614
+RB_612.jpg,BRRI,Rice Blast,Tungro,0.2956,0.1500,0.5543
+RB_613.jpg,BRRI,Rice Blast,Tungro,0.3066,0.2658,0.4276
+RB_614.jpg,BRRI,Rice Blast,Tungro,0.2601,0.2639,0.4760
+RB_615.jpg,BRRI,Rice Blast,Tungro,0.2589,0.3423,0.3988
+RB_616.jpg,BRRI,Rice Blast,Tungro,0.1296,0.1710,0.6993
+RB_617.jpg,BRRI,Rice Blast,Tungro,0.2388,0.2352,0.5260
+RB_618.jpg,BRRI,Rice Blast,Tungro,0.2958,0.2011,0.5032
+RB_619.jpg,BRRI,Rice Blast,Tungro,0.2874,0.2672,0.4454
+RB_62.jpg,BRRI,Rice Blast,Tungro,0.1854,0.2117,0.6029
+RB_620.jpg,BRRI,Rice Blast,Tungro,0.1799,0.3146,0.5055
+RB_621.jpg,BRRI,Rice Blast,Tungro,0.3634,0.2731,0.3635
+RB_622.jpg,BRRI,Rice Blast,Tungro,0.3680,0.2097,0.4223
+RB_623.jpg,BRRI,Rice Blast,Tungro,0.2956,0.1500,0.5543
+RB_624.jpg,BRRI,Rice Blast,Rice Blast,0.3255,0.4098,0.2647
+RB_625.jpg,BRRI,Rice Blast,Tungro,0.2670,0.2663,0.4666
+RB_626.jpg,BRRI,Rice Blast,Tungro,0.2780,0.2346,0.4874
+RB_627.jpg,BRRI,Rice Blast,Tungro,0.2901,0.1621,0.5478
+RB_628.jpg,BRRI,Rice Blast,Tungro,0.4595,0.0757,0.4648
+RB_629.jpg,BRRI,Rice Blast,Tungro,0.3170,0.2426,0.4404
+RB_63.jpg,BRRI,Rice Blast,Tungro,0.2768,0.2033,0.5199
+RB_630.jpg,BRRI,Rice Blast,Tungro,0.2676,0.2243,0.5080
+RB_631.jpg,BRRI,Rice Blast,Tungro,0.2968,0.2538,0.4494
+RB_632.jpg,BRRI,Rice Blast,Tungro,0.2554,0.1938,0.5508
+RB_633.jpg,BRRI,Rice Blast,Tungro,0.3671,0.2592,0.3737
+RB_634.jpg,BRRI,Rice Blast,Tungro,0.3783,0.1829,0.4388
+RB_635.jpg,BRRI,Rice Blast,Tungro,0.3653,0.1613,0.4734
+RB_636.jpg,BRRI,Rice Blast,Tungro,0.2598,0.1601,0.5801
+RB_637.jpg,BRRI,Rice Blast,Tungro,0.2598,0.1601,0.5801
+RB_638.jpg,BRRI,Rice Blast,Tungro,0.2928,0.1702,0.5370
+RB_639.jpg,BRRI,Rice Blast,Tungro,0.3191,0.1617,0.5192
+RB_64.jpg,BRRI,Rice Blast,Tungro,0.3306,0.2386,0.4308
+RB_640.jpg,BRRI,Rice Blast,Tungro,0.3209,0.1777,0.5014
+RB_641.jpg,BRRI,Rice Blast,Tungro,0.2944,0.2113,0.4943
+RB_642.jpg,BRRI,Rice Blast,Tungro,0.2944,0.2113,0.4943
+RB_643.jpg,BRRI,Rice Blast,Tungro,0.1436,0.1206,0.7358
+RB_644.jpg,BRRI,Rice Blast,Tungro,0.1436,0.1206,0.7358
+RB_645.jpg,BRRI,Rice Blast,Rice Blast,0.2449,0.4517,0.3034
+RB_646.jpg,BRRI,Rice Blast,Tungro,0.1238,0.1318,0.7444
+RB_647.jpg,BRRI,Rice Blast,Tungro,0.2793,0.2021,0.5186
+RB_648.jpg,BRRI,Rice Blast,Tungro,0.2876,0.1479,0.5645
+RB_649.jpg,BRRI,Rice Blast,Tungro,0.1238,0.1318,0.7444
+RB_65.jpg,BRRI,Rice Blast,Tungro,0.3413,0.1952,0.4635
+RB_650.jpg,BRRI,Rice Blast,Tungro,0.2536,0.1711,0.5753
+RB_651.jpg,BRRI,Rice Blast,Tungro,0.3950,0.2082,0.3969
+RB_652.jpg,BRRI,Rice Blast,Tungro,0.2768,0.2641,0.4591
+RB_653.jpg,BRRI,Rice Blast,Tungro,0.2773,0.3493,0.3734
+RB_654.jpg,BRRI,Rice Blast,Tungro,0.3716,0.2144,0.4140
+RB_655.jpg,BRRI,Rice Blast,Leaf Scald,0.5380,0.0769,0.3851
+RB_656.jpg,BRRI,Rice Blast,Tungro,0.3027,0.1873,0.5100
+RB_657.jpg,BRRI,Rice Blast,Rice Blast,0.3671,0.3671,0.2658
+RB_658.jpg,BRRI,Rice Blast,Tungro,0.2572,0.3572,0.3856
+RB_659.jpg,BRRI,Rice Blast,Tungro,0.2733,0.1517,0.5751
+RB_66.jpg,BRRI,Rice Blast,Tungro,0.3382,0.2783,0.3835
+RB_660.jpg,BRRI,Rice Blast,Tungro,0.2733,0.1517,0.5751
+RB_661.jpg,BRRI,Rice Blast,Leaf Scald,0.4385,0.1767,0.3848
+RB_662.jpg,BRRI,Rice Blast,Tungro,0.2044,0.3095,0.4861
+RB_663.jpg,BRRI,Rice Blast,Tungro,0.3362,0.1427,0.5211
+RB_664.jpg,BRRI,Rice Blast,Tungro,0.2200,0.1762,0.6038
+RB_665.jpg,BRRI,Rice Blast,Tungro,0.1999,0.1213,0.6787
+RB_666.jpg,BRRI,Rice Blast,Tungro,0.2515,0.1620,0.5866
+RB_667.jpg,BRRI,Rice Blast,Leaf Scald,0.4296,0.1848,0.3856
+RB_668.jpg,BRRI,Rice Blast,Tungro,0.2372,0.2147,0.5481
+RB_669.jpg,BRRI,Rice Blast,Tungro,0.2372,0.2147,0.5481
+RB_67.jpg,BRRI,Rice Blast,Tungro,0.3313,0.2317,0.4370
+RB_670.jpg,BRRI,Rice Blast,Tungro,0.2581,0.1928,0.5490
+RB_671.jpg,BRRI,Rice Blast,Tungro,0.2503,0.2349,0.5148
+RB_672.jpg,BRRI,Rice Blast,Tungro,0.2913,0.1354,0.5733
+RB_673.jpg,BRRI,Rice Blast,Tungro,0.2913,0.1354,0.5733
+RB_674.jpg,BRRI,Rice Blast,Tungro,0.2659,0.2227,0.5114
+RB_675.jpg,BRRI,Rice Blast,Tungro,0.2800,0.2657,0.4543
+RB_676.jpg,BRRI,Rice Blast,Tungro,0.2857,0.1764,0.5378
+RB_677.jpg,BRRI,Rice Blast,Tungro,0.2659,0.2227,0.5114
+RB_678.jpg,BRRI,Rice Blast,Tungro,0.2929,0.2943,0.4128
+RB_679.jpg,BRRI,Rice Blast,Tungro,0.3148,0.1489,0.5362
+RB_68.jpg,BRRI,Rice Blast,Tungro,0.2162,0.1401,0.6437
+RB_680.jpg,BRRI,Rice Blast,Tungro,0.2295,0.3839,0.3866
+RB_681.jpg,BRRI,Rice Blast,Tungro,0.3397,0.2141,0.4462
+RB_682.jpg,BRRI,Rice Blast,Tungro,0.2841,0.1616,0.5543
+RB_683.jpg,BRRI,Rice Blast,Tungro,0.2952,0.1964,0.5084
+RB_684.jpg,BRRI,Rice Blast,Tungro,0.2952,0.1964,0.5084
+RB_685.jpg,BRRI,Rice Blast,Rice Blast,0.3007,0.3787,0.3206
+RB_686.jpg,BRRI,Rice Blast,Tungro,0.2695,0.1246,0.6058
+RB_687.jpg,BRRI,Rice Blast,Rice Blast,0.3007,0.3787,0.3206
+RB_688.jpg,BRRI,Rice Blast,Tungro,0.2976,0.1970,0.5054
+RB_689.jpg,BRRI,Rice Blast,Tungro,0.2704,0.2151,0.5146
+RB_69.jpg,BRRI,Rice Blast,Tungro,0.4009,0.1773,0.4218
+RB_690.jpg,BRRI,Rice Blast,Tungro,0.2976,0.1970,0.5054
+RB_691.jpg,BRRI,Rice Blast,Tungro,0.2770,0.3059,0.4171
+RB_692.jpg,BRRI,Rice Blast,Tungro,0.2770,0.3059,0.4171
+RB_693.jpg,BRRI,Rice Blast,Tungro,0.3473,0.1104,0.5424
+RB_694.jpg,BRRI,Rice Blast,Rice Blast,0.2224,0.4257,0.3519
+RB_695.jpg,BRRI,Rice Blast,Tungro,0.1961,0.1742,0.6298
+RB_696.jpg,BRRI,Rice Blast,Tungro,0.2196,0.1365,0.6440
+RB_7.jpg,BRRI,Rice Blast,Tungro,0.2664,0.1457,0.5879
+RB_70.jpg,BRRI,Rice Blast,Tungro,0.2940,0.2412,0.4648
+RB_71.jpg,BRRI,Rice Blast,Tungro,0.2317,0.1922,0.5761
+RB_72.jpg,BRRI,Rice Blast,Tungro,0.2432,0.2792,0.4776
+RB_73.jpg,BRRI,Rice Blast,Tungro,0.2898,0.2762,0.4340
+RB_74.jpg,BRRI,Rice Blast,Tungro,0.2543,0.2598,0.4859
+RB_75.jpg,BRRI,Rice Blast,Tungro,0.2993,0.2044,0.4963
+RB_76.jpg,BRRI,Rice Blast,Tungro,0.3309,0.2256,0.4435
+RB_77.jpg,BRRI,Rice Blast,Tungro,0.2947,0.2280,0.4773
+RB_78.jpg,BRRI,Rice Blast,Leaf Scald,0.4145,0.1893,0.3962
+RB_79.jpg,BRRI,Rice Blast,Tungro,0.2855,0.1304,0.5840
+RB_8.jpg,BRRI,Rice Blast,Leaf Scald,0.4784,0.2499,0.2717
+RB_80.jpg,BRRI,Rice Blast,Tungro,0.2891,0.2088,0.5021
+RB_81.jpg,BRRI,Rice Blast,Tungro,0.2964,0.1752,0.5284
+RB_82.jpg,BRRI,Rice Blast,Tungro,0.2475,0.1132,0.6393
+RB_83.jpg,BRRI,Rice Blast,Leaf Scald,0.4375,0.2016,0.3609
+RB_84.jpg,BRRI,Rice Blast,Tungro,0.2738,0.1603,0.5659
+RB_85.jpg,BRRI,Rice Blast,Tungro,0.2257,0.2797,0.4947
+RB_86.jpg,BRRI,Rice Blast,Tungro,0.3505,0.1466,0.5030
+RB_87.jpg,BRRI,Rice Blast,Tungro,0.2988,0.1626,0.5386
+RB_88.jpg,BRRI,Rice Blast,Tungro,0.2883,0.2603,0.4515
+RB_89.jpg,BRRI,Rice Blast,Tungro,0.2760,0.2488,0.4752
+RB_9.jpg,BRRI,Rice Blast,Tungro,0.3266,0.3020,0.3714
+RB_90.jpg,BRRI,Rice Blast,Tungro,0.1267,0.0196,0.8537
+RB_91.jpg,BRRI,Rice Blast,Tungro,0.3248,0.2691,0.4062
+RB_92.jpg,BRRI,Rice Blast,Tungro,0.2252,0.2641,0.5107
+RB_93.jpg,BRRI,Rice Blast,Tungro,0.3794,0.2058,0.4147
+RB_94.jpg,BRRI,Rice Blast,Tungro,0.3252,0.2544,0.4203
+RB_95.jpg,BRRI,Rice Blast,Tungro,0.3897,0.0954,0.5149
+RB_96.jpg,BRRI,Rice Blast,Tungro,0.3127,0.2426,0.4447
+RB_97.jpg,BRRI,Rice Blast,Tungro,0.2673,0.1812,0.5514
+RB_98.jpg,BRRI,Rice Blast,Tungro,0.3023,0.2117,0.4860
+RB_99.jpg,BRRI,Rice Blast,Leaf Scald,0.3866,0.2345,0.3789
+RT_1.jpg,BRRI,Tungro,Tungro,0.2608,0.2650,0.4742
+RT_10.jpg,BRRI,Tungro,Tungro,0.2647,0.2216,0.5137
+RT_100.jpg,BRRI,Tungro,Tungro,0.3164,0.1687,0.5149
+RT_101.jpg,BRRI,Tungro,Leaf Scald,0.4477,0.2116,0.3408
+RT_102.jpg,BRRI,Tungro,Tungro,0.3090,0.2271,0.4640
+RT_103.jpg,BRRI,Tungro,Tungro,0.1995,0.1203,0.6802
+RT_104.jpg,BRRI,Tungro,Tungro,0.2658,0.2744,0.4598
+RT_105.jpg,BRRI,Tungro,Tungro,0.2633,0.1387,0.5979
+RT_106.jpg,BRRI,Tungro,Tungro,0.3288,0.2785,0.3927
+RT_107.jpg,BRRI,Tungro,Tungro,0.3918,0.1534,0.4548
+RT_108.jpg,BRRI,Tungro,Tungro,0.2958,0.3031,0.4012
+RT_109.jpg,BRRI,Tungro,Tungro,0.2363,0.2867,0.4770
+RT_11.jpg,BRRI,Tungro,Tungro,0.2748,0.2970,0.4282
+RT_110.jpg,BRRI,Tungro,Leaf Scald,0.4398,0.2230,0.3373
+RT_111.jpg,BRRI,Tungro,Tungro,0.3357,0.1613,0.5030
+RT_112.jpg,BRRI,Tungro,Tungro,0.2084,0.1094,0.6822
+RT_113.jpg,BRRI,Tungro,Tungro,0.2847,0.1777,0.5376
+RT_114.jpg,BRRI,Tungro,Tungro,0.3215,0.2135,0.4649
+RT_115.jpg,BRRI,Tungro,Tungro,0.3243,0.2444,0.4313
+RT_116.jpg,BRRI,Tungro,Tungro,0.2537,0.1537,0.5926
+RT_117.jpg,BRRI,Tungro,Tungro,0.2713,0.2334,0.4953
+RT_118.jpg,BRRI,Tungro,Tungro,0.3371,0.1606,0.5024
+RT_119.jpg,BRRI,Tungro,Tungro,0.2095,0.3583,0.4322
+RT_12.jpg,BRRI,Tungro,Tungro,0.3336,0.2582,0.4082
+RT_120.jpg,BRRI,Tungro,Tungro,0.2978,0.3128,0.3894
+RT_121.jpg,BRRI,Tungro,Tungro,0.3032,0.2094,0.4874
+RT_122.jpg,BRRI,Tungro,Tungro,0.2383,0.1689,0.5928
+RT_123.jpg,BRRI,Tungro,Tungro,0.2317,0.2353,0.5330
+RT_124.jpg,BRRI,Tungro,Tungro,0.2492,0.1620,0.5888
+RT_125.jpg,BRRI,Tungro,Tungro,0.2477,0.2220,0.5303
+RT_126.jpg,BRRI,Tungro,Tungro,0.3086,0.2602,0.4312
+RT_127.jpg,BRRI,Tungro,Tungro,0.3141,0.1735,0.5124
+RT_128.jpg,BRRI,Tungro,Tungro,0.3834,0.1958,0.4207
+RT_129.jpg,BRRI,Tungro,Tungro,0.2105,0.1286,0.6609
+RT_13.jpg,BRRI,Tungro,Tungro,0.3263,0.1681,0.5056
+RT_130.jpg,BRRI,Tungro,Tungro,0.2811,0.2767,0.4421
+RT_131.jpg,BRRI,Tungro,Tungro,0.2778,0.2545,0.4677
+RT_132.jpg,BRRI,Tungro,Tungro,0.2604,0.2194,0.5203
+RT_133.jpg,BRRI,Tungro,Tungro,0.3132,0.1216,0.5652
+RT_134.jpg,BRRI,Tungro,Tungro,0.2880,0.1502,0.5618
+RT_135.jpg,BRRI,Tungro,Tungro,0.3483,0.1234,0.5283
+RT_136.jpg,BRRI,Tungro,Tungro,0.2231,0.1736,0.6033
+RT_137.jpg,BRRI,Tungro,Tungro,0.2609,0.1794,0.5597
+RT_138.jpg,BRRI,Tungro,Tungro,0.3040,0.2806,0.4154
+RT_139.jpg,BRRI,Tungro,Tungro,0.1977,0.1666,0.6358
+RT_14.jpg,BRRI,Tungro,Tungro,0.3570,0.1529,0.4901
+RT_140.jpg,BRRI,Tungro,Tungro,0.2720,0.1209,0.6071
+RT_141.jpg,BRRI,Tungro,Tungro,0.2970,0.2882,0.4148
+RT_142.jpg,BRRI,Tungro,Tungro,0.2928,0.2299,0.4774
+RT_143.jpg,BRRI,Tungro,Tungro,0.2504,0.1078,0.6418
+RT_144.jpg,BRRI,Tungro,Tungro,0.2913,0.3384,0.3703
+RT_145.jpg,BRRI,Tungro,Tungro,0.2000,0.1240,0.6760
+RT_146.jpg,BRRI,Tungro,Tungro,0.3145,0.1916,0.4939
+RT_147.jpg,BRRI,Tungro,Tungro,0.2292,0.2381,0.5327
+RT_148.jpg,BRRI,Tungro,Tungro,0.2567,0.1939,0.5494
+RT_149.jpg,BRRI,Tungro,Tungro,0.2193,0.2625,0.5182
+RT_15.jpg,BRRI,Tungro,Tungro,0.2354,0.2716,0.4930
+RT_150.jpg,BRRI,Tungro,Tungro,0.3002,0.1004,0.5994
+RT_151.jpg,BRRI,Tungro,Tungro,0.2789,0.3006,0.4205
+RT_152.jpg,BRRI,Tungro,Tungro,0.2987,0.1744,0.5269
+RT_153.jpg,BRRI,Tungro,Tungro,0.2827,0.2577,0.4596
+RT_154.jpg,BRRI,Tungro,Tungro,0.2859,0.2349,0.4793
+RT_155.jpg,BRRI,Tungro,Leaf Scald,0.3416,0.3415,0.3169
+RT_156.jpg,BRRI,Tungro,Leaf Scald,0.4287,0.2557,0.3157
+RT_157.jpg,BRRI,Tungro,Tungro,0.2656,0.2810,0.4534
+RT_158.jpg,BRRI,Tungro,Tungro,0.2345,0.3635,0.4020
+RT_159.jpg,BRRI,Tungro,Tungro,0.2427,0.1934,0.5639
+RT_16.jpg,BRRI,Tungro,Tungro,0.2914,0.2111,0.4975
+RT_160.jpg,BRRI,Tungro,Tungro,0.2598,0.2979,0.4423
+RT_161.jpg,BRRI,Tungro,Tungro,0.2987,0.1977,0.5036
+RT_162.jpg,BRRI,Tungro,Tungro,0.2546,0.1410,0.6044
+RT_163.jpg,BRRI,Tungro,Tungro,0.1558,0.0763,0.7678
+RT_164.jpg,BRRI,Tungro,Tungro,0.3162,0.2048,0.4789
+RT_165.jpg,BRRI,Tungro,Tungro,0.2850,0.0480,0.6669
+RT_166.jpg,BRRI,Tungro,Tungro,0.1937,0.1290,0.6774
+RT_167.jpg,BRRI,Tungro,Tungro,0.2743,0.1821,0.5436
+RT_168.jpg,BRRI,Tungro,Tungro,0.3672,0.2062,0.4267
+RT_169.jpg,BRRI,Tungro,Tungro,0.2895,0.1864,0.5241
+RT_17.jpg,BRRI,Tungro,Tungro,0.2736,0.2913,0.4351
+RT_170.jpg,BRRI,Tungro,Tungro,0.2031,0.1156,0.6813
+RT_171.jpg,BRRI,Tungro,Tungro,0.1916,0.2181,0.5903
+RT_172.jpg,BRRI,Tungro,Tungro,0.2304,0.3432,0.4264
+RT_173.jpg,BRRI,Tungro,Tungro,0.2992,0.1510,0.5498
+RT_174.jpg,BRRI,Tungro,Tungro,0.3207,0.1523,0.5270
+RT_175.jpg,BRRI,Tungro,Tungro,0.2744,0.1641,0.5615
+RT_176.jpg,BRRI,Tungro,Tungro,0.3047,0.1274,0.5679
+RT_177.jpg,BRRI,Tungro,Tungro,0.2550,0.2792,0.4658
+RT_178.jpg,BRRI,Tungro,Tungro,0.3217,0.2991,0.3792
+RT_179.jpg,BRRI,Tungro,Leaf Scald,0.9999,0.0001,0.0000
+RT_18.jpg,BRRI,Tungro,Tungro,0.2686,0.2540,0.4774
+RT_180.jpg,BRRI,Tungro,Tungro,0.3109,0.3342,0.3549
+RT_181.jpg,BRRI,Tungro,Tungro,0.1815,0.1088,0.7097
+RT_182.jpg,BRRI,Tungro,Tungro,0.3040,0.2834,0.4126
+RT_183.jpg,BRRI,Tungro,Tungro,0.2930,0.2312,0.4758
+RT_184.jpg,BRRI,Tungro,Tungro,0.2812,0.2896,0.4292
+RT_185.jpg,BRRI,Tungro,Tungro,0.2330,0.2055,0.5615
+RT_186.jpg,BRRI,Tungro,Tungro,0.2801,0.2642,0.4557
+RT_187.jpg,BRRI,Tungro,Tungro,0.2313,0.2406,0.5280
+RT_188.jpg,BRRI,Tungro,Tungro,0.2455,0.1421,0.6125
+RT_189.jpg,BRRI,Tungro,Tungro,0.2671,0.2287,0.5042
+RT_19.jpg,BRRI,Tungro,Tungro,0.3741,0.1722,0.4536
+RT_190.jpg,BRRI,Tungro,Tungro,0.3192,0.2437,0.4371
+RT_191.jpg,BRRI,Tungro,Tungro,0.3239,0.1557,0.5204
+RT_192.jpg,BRRI,Tungro,Tungro,0.2540,0.1771,0.5689
+RT_193.jpg,BRRI,Tungro,Tungro,0.2827,0.1240,0.5933
+RT_194.jpg,BRRI,Tungro,Tungro,0.1780,0.1146,0.7073
+RT_195.jpg,BRRI,Tungro,Tungro,0.3956,0.1721,0.4322
+RT_196.jpg,BRRI,Tungro,Tungro,0.3229,0.1245,0.5527
+RT_197.jpg,BRRI,Tungro,Tungro,0.3107,0.3305,0.3588
+RT_198.jpg,BRRI,Tungro,Tungro,0.3150,0.2405,0.4444
+RT_199.jpg,BRRI,Tungro,Tungro,0.3811,0.2063,0.4126
+RT_2.jpg,BRRI,Tungro,Tungro,0.3252,0.1025,0.5724
+RT_20.jpg,BRRI,Tungro,Tungro,0.2948,0.2907,0.4145
+RT_200.jpg,BRRI,Tungro,Tungro,0.2699,0.1379,0.5922
+RT_201.jpg,BRRI,Tungro,Tungro,0.2471,0.1811,0.5718
+RT_202.jpg,BRRI,Tungro,Tungro,0.2790,0.3179,0.4031
+RT_203.jpg,BRRI,Tungro,Tungro,0.2215,0.2665,0.5120
+RT_204.jpg,BRRI,Tungro,Tungro,0.1984,0.1807,0.6209
+RT_205.jpg,BRRI,Tungro,Tungro,0.2404,0.1729,0.5867
+RT_206.jpg,BRRI,Tungro,Tungro,0.2489,0.2153,0.5358
+RT_207.jpg,BRRI,Tungro,Tungro,0.2873,0.0908,0.6219
+RT_208.jpg,BRRI,Tungro,Tungro,0.1434,0.0750,0.7817
+RT_209.jpg,BRRI,Tungro,Tungro,0.2660,0.2991,0.4349
+RT_21.jpg,BRRI,Tungro,Tungro,0.3593,0.2477,0.3930
+RT_210.jpg,BRRI,Tungro,Tungro,0.2807,0.3490,0.3703
+RT_211.jpg,BRRI,Tungro,Tungro,0.3305,0.2055,0.4639
+RT_212.jpg,BRRI,Tungro,Tungro,0.3034,0.2022,0.4944
+RT_213.jpg,BRRI,Tungro,Tungro,0.3052,0.2112,0.4836
+RT_214.jpg,BRRI,Tungro,Tungro,0.2445,0.2653,0.4902
+RT_215.jpg,BRRI,Tungro,Tungro,0.2897,0.3002,0.4101
+RT_216.jpg,BRRI,Tungro,Tungro,0.2762,0.3251,0.3986
+RT_217.jpg,BRRI,Tungro,Tungro,0.2697,0.2633,0.4670
+RT_218.jpg,BRRI,Tungro,Tungro,0.2749,0.3085,0.4166
+RT_219.jpg,BRRI,Tungro,Tungro,0.2622,0.2475,0.4902
+RT_22.jpg,BRRI,Tungro,Tungro,0.2865,0.2085,0.5050
+RT_220.jpg,BRRI,Tungro,Tungro,0.2303,0.2123,0.5574
+RT_221.jpg,BRRI,Tungro,Tungro,0.2908,0.2911,0.4181
+RT_222.jpg,BRRI,Tungro,Tungro,0.1129,0.0417,0.8454
+RT_223.jpg,BRRI,Tungro,Tungro,0.2522,0.2547,0.4932
+RT_224.jpg,BRRI,Tungro,Tungro,0.1966,0.2287,0.5746
+RT_225.jpg,BRRI,Tungro,Tungro,0.2887,0.2459,0.4654
+RT_226.jpg,BRRI,Tungro,Tungro,0.2229,0.1374,0.6398
+RT_227.jpg,BRRI,Tungro,Tungro,0.2473,0.1788,0.5739
+RT_228.jpg,BRRI,Tungro,Tungro,0.3042,0.2428,0.4530
+RT_229.jpg,BRRI,Tungro,Rice Blast,0.3287,0.3629,0.3083
+RT_23.jpg,BRRI,Tungro,Tungro,0.2625,0.2682,0.4693
+RT_230.jpg,BRRI,Tungro,Tungro,0.2512,0.0894,0.6594
+RT_231.jpg,BRRI,Tungro,Tungro,0.2791,0.1923,0.5286
+RT_232.jpg,BRRI,Tungro,Tungro,0.2833,0.3163,0.4004
+RT_233.jpg,BRRI,Tungro,Tungro,0.2355,0.2869,0.4776
+RT_234.jpg,BRRI,Tungro,Tungro,0.2542,0.1885,0.5573
+RT_235.jpg,BRRI,Tungro,Tungro,0.3855,0.1237,0.4908
+RT_236.jpg,BRRI,Tungro,Tungro,0.3260,0.1383,0.5357
+RT_237.jpg,BRRI,Tungro,Tungro,0.1735,0.1097,0.7168
+RT_238.jpg,BRRI,Tungro,Tungro,0.3872,0.1765,0.4363
+RT_239.jpg,BRRI,Tungro,Tungro,0.2654,0.2513,0.4832
+RT_24.jpg,BRRI,Tungro,Tungro,0.2259,0.2133,0.5608
+RT_25.jpg,BRRI,Tungro,Tungro,0.3078,0.2780,0.4142
+RT_26.jpg,BRRI,Tungro,Tungro,0.3338,0.1528,0.5133
+RT_27.jpg,BRRI,Tungro,Tungro,0.2492,0.1547,0.5961
+RT_28.jpg,BRRI,Tungro,Tungro,0.4080,0.1517,0.4404
+RT_29.jpg,BRRI,Tungro,Leaf Scald,0.3535,0.3261,0.3204
+RT_3.jpg,BRRI,Tungro,Tungro,0.2530,0.1418,0.6052
+RT_30.jpg,BRRI,Tungro,Tungro,0.2554,0.1488,0.5958
+RT_31.jpg,BRRI,Tungro,Leaf Scald,0.4342,0.1797,0.3860
+RT_32.jpg,BRRI,Tungro,Tungro,0.2660,0.2164,0.5175
+RT_33.jpg,BRRI,Tungro,Tungro,0.2157,0.1395,0.6448
+RT_34.jpg,BRRI,Tungro,Tungro,0.3430,0.1274,0.5296
+RT_35.jpg,BRRI,Tungro,Tungro,0.1339,0.0673,0.7987
+RT_36.jpg,BRRI,Tungro,Tungro,0.3314,0.2118,0.4568
+RT_37.jpg,BRRI,Tungro,Tungro,0.2984,0.2340,0.4676
+RT_38.jpg,BRRI,Tungro,Tungro,0.3342,0.2820,0.3838
+RT_39.jpg,BRRI,Tungro,Tungro,0.2523,0.2616,0.4861
+RT_4.jpg,BRRI,Tungro,Tungro,0.3066,0.2053,0.4881
+RT_40.jpg,BRRI,Tungro,Tungro,0.2683,0.1134,0.6183
+RT_41.jpg,BRRI,Tungro,Tungro,0.2689,0.2490,0.4821
+RT_42.jpg,BRRI,Tungro,Leaf Scald,0.3791,0.2530,0.3679
+RT_43.jpg,BRRI,Tungro,Leaf Scald,0.3920,0.2263,0.3816
+RT_44.jpg,BRRI,Tungro,Rice Blast,0.3463,0.3589,0.2948
+RT_45.jpg,BRRI,Tungro,Tungro,0.3081,0.1431,0.5488
+RT_46.jpg,BRRI,Tungro,Leaf Scald,0.3577,0.3267,0.3157
+RT_47.jpg,BRRI,Tungro,Tungro,0.1344,0.0444,0.8212
+RT_48.jpg,BRRI,Tungro,Tungro,0.1930,0.1676,0.6394
+RT_49.jpg,BRRI,Tungro,Tungro,0.2506,0.1406,0.6088
+RT_5.jpg,BRRI,Tungro,Tungro,0.2543,0.2214,0.5243
+RT_50.jpg,BRRI,Tungro,Tungro,0.2898,0.1669,0.5432
+RT_51.jpg,BRRI,Tungro,Tungro,0.2575,0.2269,0.5156
+RT_52.jpg,BRRI,Tungro,Tungro,0.2061,0.1186,0.6754
+RT_53.jpg,BRRI,Tungro,Tungro,0.2910,0.2864,0.4226
+RT_54.jpg,BRRI,Tungro,Tungro,0.3094,0.2266,0.4639
+RT_55.jpg,BRRI,Tungro,Tungro,0.3123,0.2738,0.4139
+RT_56.jpg,BRRI,Tungro,Rice Blast,0.3455,0.3583,0.2963
+RT_57.jpg,BRRI,Tungro,Tungro,0.2085,0.1536,0.6379
+RT_58.jpg,BRRI,Tungro,Tungro,0.2966,0.3084,0.3950
+RT_59.jpg,BRRI,Tungro,Tungro,0.3150,0.1484,0.5366
+RT_6.jpg,BRRI,Tungro,Tungro,0.2743,0.2468,0.4789
+RT_60.jpg,BRRI,Tungro,Tungro,0.2977,0.2474,0.4549
+RT_61.jpg,BRRI,Tungro,Tungro,0.2686,0.1917,0.5397
+RT_62.jpg,BRRI,Tungro,Tungro,0.2386,0.2456,0.5158
+RT_63.jpg,BRRI,Tungro,Tungro,0.1912,0.1402,0.6686
+RT_64.jpg,BRRI,Tungro,Tungro,0.2581,0.1382,0.6037
+RT_65.jpg,BRRI,Tungro,Leaf Scald,0.4429,0.1534,0.4037
+RT_66.jpg,BRRI,Tungro,Tungro,0.3248,0.1831,0.4922
+RT_67.jpg,BRRI,Tungro,Tungro,0.3198,0.1620,0.5183
+RT_68.jpg,BRRI,Tungro,Tungro,0.3004,0.2770,0.4226
+RT_69.jpg,BRRI,Tungro,Tungro,0.2804,0.3156,0.4040
+RT_7.jpg,BRRI,Tungro,Tungro,0.1498,0.0582,0.7919
+RT_70.jpg,BRRI,Tungro,Rice Blast,0.3032,0.3555,0.3412
+RT_71.jpg,BRRI,Tungro,Tungro,0.2340,0.1942,0.5717
+RT_72.jpg,BRRI,Tungro,Tungro,0.3256,0.1722,0.5022
+RT_73.jpg,BRRI,Tungro,Tungro,0.2331,0.2410,0.5259
+RT_74.jpg,BRRI,Tungro,Tungro,0.2390,0.2125,0.5485
+RT_75.jpg,BRRI,Tungro,Tungro,0.3056,0.1899,0.5044
+RT_76.jpg,BRRI,Tungro,Tungro,0.4009,0.1740,0.4251
+RT_77.jpg,BRRI,Tungro,Tungro,0.2124,0.0988,0.6888
+RT_78.jpg,BRRI,Tungro,Tungro,0.2484,0.2478,0.5038
+RT_79.jpg,BRRI,Tungro,Tungro,0.2156,0.1712,0.6132
+RT_8.jpg,BRRI,Tungro,Tungro,0.3540,0.2314,0.4145
+RT_80.jpg,BRRI,Tungro,Tungro,0.1823,0.1614,0.6563
+RT_81.jpg,BRRI,Tungro,Tungro,0.2393,0.2361,0.5245
+RT_82.jpg,BRRI,Tungro,Tungro,0.3274,0.1780,0.4946
+RT_83.jpg,BRRI,Tungro,Tungro,0.2769,0.2041,0.5190
+RT_84.jpg,BRRI,Tungro,Tungro,0.3331,0.1790,0.4879
+RT_85.jpg,BRRI,Tungro,Tungro,0.2362,0.2717,0.4921
+RT_86.jpg,BRRI,Tungro,Tungro,0.2860,0.1091,0.6049
+RT_87.jpg,BRRI,Tungro,Tungro,0.2988,0.1698,0.5314
+RT_88.jpg,BRRI,Tungro,Tungro,0.3228,0.1808,0.4964
+RT_89.jpg,BRRI,Tungro,Tungro,0.3072,0.2033,0.4895
+RT_9.jpg,BRRI,Tungro,Tungro,0.2335,0.1804,0.5861
+RT_90.jpg,BRRI,Tungro,Leaf Scald,0.4405,0.1292,0.4303
+RT_91.jpg,BRRI,Tungro,Tungro,0.3201,0.1724,0.5075
+RT_92.jpg,BRRI,Tungro,Tungro,0.2936,0.0814,0.6250
+RT_93.jpg,BRRI,Tungro,Tungro,0.2965,0.2400,0.4635
+RT_94.jpg,BRRI,Tungro,Tungro,0.2683,0.2758,0.4559
+RT_95.jpg,BRRI,Tungro,Tungro,0.2709,0.1406,0.5885
+RT_96.jpg,BRRI,Tungro,Tungro,0.2386,0.2422,0.5191
+RT_97.jpg,BRRI,Tungro,Tungro,0.3729,0.1404,0.4867
+RT_98.jpg,BRRI,Tungro,Tungro,0.3161,0.2474,0.4365
+RT_99.jpg,BRRI,Tungro,Tungro,0.1936,0.1924,0.6140
+LS_1.jpg,BRRI,Leaf Scald,Tungro,0.2247,0.2470,0.5283
+LS_10.jpg,BRRI,Leaf Scald,Tungro,0.2888,0.1993,0.5120
+LS_100.jpg,BRRI,Leaf Scald,Tungro,0.2799,0.2109,0.5093
+LS_101.jpg,BRRI,Leaf Scald,Tungro,0.1722,0.1165,0.7113
+LS_102.jpg,BRRI,Leaf Scald,Tungro,0.3466,0.2721,0.3813
+LS_103.jpg,BRRI,Leaf Scald,Tungro,0.2950,0.2970,0.4080
+LS_104.jpg,BRRI,Leaf Scald,Tungro,0.2788,0.1641,0.5571
+LS_105.jpg,BRRI,Leaf Scald,Tungro,0.2494,0.2598,0.4908
+LS_106.jpg,BRRI,Leaf Scald,Tungro,0.2792,0.2018,0.5190
+LS_107.jpg,BRRI,Leaf Scald,Tungro,0.3492,0.2176,0.4332
+LS_108.jpg,BRRI,Leaf Scald,Tungro,0.3504,0.2930,0.3566
+LS_109.jpg,BRRI,Leaf Scald,Tungro,0.2048,0.1173,0.6779
+LS_11.jpg,BRRI,Leaf Scald,Tungro,0.3063,0.2814,0.4122
+LS_110.jpg,BRRI,Leaf Scald,Tungro,0.2237,0.2169,0.5594
+LS_111.jpg,BRRI,Leaf Scald,Tungro,0.3039,0.2745,0.4215
+LS_112.jpg,BRRI,Leaf Scald,Tungro,0.2320,0.1173,0.6506
+LS_113.jpg,BRRI,Leaf Scald,Tungro,0.2669,0.2315,0.5016
+LS_114.jpg,BRRI,Leaf Scald,Tungro,0.3434,0.1424,0.5142
+LS_115.jpg,BRRI,Leaf Scald,Tungro,0.2312,0.2288,0.5400
+LS_116.jpg,BRRI,Leaf Scald,Tungro,0.3242,0.2075,0.4682
+LS_117.jpg,BRRI,Leaf Scald,Tungro,0.2300,0.1600,0.6101
+LS_118.jpg,BRRI,Leaf Scald,Tungro,0.2369,0.2617,0.5015
+LS_119.jpg,BRRI,Leaf Scald,Tungro,0.3193,0.2360,0.4447
+LS_12.jpg,BRRI,Leaf Scald,Tungro,0.2778,0.2152,0.5070
+LS_120.jpg,BRRI,Leaf Scald,Tungro,0.3454,0.3014,0.3532
+LS_121.jpg,BRRI,Leaf Scald,Tungro,0.2194,0.1516,0.6290
+LS_122.jpg,BRRI,Leaf Scald,Rice Blast,0.2298,0.3891,0.3811
+LS_123.jpg,BRRI,Leaf Scald,Tungro,0.2224,0.3046,0.4730
+LS_124.jpg,BRRI,Leaf Scald,Leaf Scald,0.5462,0.0478,0.4060
+LS_125.jpg,BRRI,Leaf Scald,Tungro,0.2189,0.1494,0.6317
+LS_126.jpg,BRRI,Leaf Scald,Tungro,0.2224,0.3046,0.4730
+LS_127.jpg,BRRI,Leaf Scald,Tungro,0.2775,0.2173,0.5052
+LS_128.jpg,BRRI,Leaf Scald,Tungro,0.3257,0.2386,0.4358
+LS_129.jpg,BRRI,Leaf Scald,Tungro,0.3246,0.2186,0.4568
+LS_13.jpg,BRRI,Leaf Scald,Tungro,0.2955,0.1324,0.5721
+LS_130.jpg,BRRI,Leaf Scald,Tungro,0.1431,0.0742,0.7827
+LS_131.jpg,BRRI,Leaf Scald,Tungro,0.1697,0.0546,0.7757
+LS_132.jpg,BRRI,Leaf Scald,Tungro,0.2509,0.2745,0.4746
+LS_133.jpg,BRRI,Leaf Scald,Tungro,0.2066,0.0609,0.7325
+LS_134.jpg,BRRI,Leaf Scald,Tungro,0.3029,0.2685,0.4286
+LS_135.jpg,BRRI,Leaf Scald,Tungro,0.1642,0.1440,0.6917
+LS_136.jpg,BRRI,Leaf Scald,Tungro,0.1515,0.1111,0.7373
+LS_137.jpg,BRRI,Leaf Scald,Tungro,0.3195,0.2124,0.4681
+LS_138.jpg,BRRI,Leaf Scald,Tungro,0.2962,0.2034,0.5004
+LS_139.jpg,BRRI,Leaf Scald,Tungro,0.1844,0.0731,0.7425
+LS_14.jpg,BRRI,Leaf Scald,Tungro,0.2937,0.1650,0.5414
+LS_140.jpg,BRRI,Leaf Scald,Tungro,0.2623,0.3027,0.4350
+LS_141.jpg,BRRI,Leaf Scald,Tungro,0.2962,0.2421,0.4617
+LS_142.jpg,BRRI,Leaf Scald,Tungro,0.3582,0.2538,0.3879
+LS_143.jpg,BRRI,Leaf Scald,Tungro,0.2967,0.1896,0.5138
+LS_144.jpg,BRRI,Leaf Scald,Tungro,0.2689,0.1347,0.5964
+LS_145.jpg,BRRI,Leaf Scald,Tungro,0.2056,0.2190,0.5754
+LS_146.jpg,BRRI,Leaf Scald,Tungro,0.2829,0.2031,0.5140
+LS_147.jpg,BRRI,Leaf Scald,Tungro,0.2908,0.2659,0.4432
+LS_148.jpg,BRRI,Leaf Scald,Tungro,0.2606,0.2532,0.4863
+LS_149.jpg,BRRI,Leaf Scald,Tungro,0.2023,0.2080,0.5897
+LS_15.jpg,BRRI,Leaf Scald,Tungro,0.2651,0.2039,0.5310
+LS_150.jpg,BRRI,Leaf Scald,Tungro,0.1850,0.1071,0.7079
+LS_151.jpg,BRRI,Leaf Scald,Tungro,0.2016,0.1866,0.6119
+LS_152.jpg,BRRI,Leaf Scald,Tungro,0.2513,0.2345,0.5142
+LS_153.jpg,BRRI,Leaf Scald,Tungro,0.2867,0.1862,0.5271
+LS_154.jpg,BRRI,Leaf Scald,Tungro,0.3391,0.1762,0.4847
+LS_155.jpg,BRRI,Leaf Scald,Tungro,0.3345,0.2236,0.4420
+LS_156.jpg,BRRI,Leaf Scald,Tungro,0.2167,0.1677,0.6156
+LS_157.jpg,BRRI,Leaf Scald,Leaf Scald,0.4263,0.1715,0.4022
+LS_158.jpg,BRRI,Leaf Scald,Tungro,0.2824,0.1993,0.5183
+LS_159.jpg,BRRI,Leaf Scald,Tungro,0.3038,0.2234,0.4728
+LS_16.jpg,BRRI,Leaf Scald,Tungro,0.2983,0.2158,0.4860
+LS_160.jpg,BRRI,Leaf Scald,Tungro,0.2690,0.2798,0.4511
+LS_161.jpg,BRRI,Leaf Scald,Tungro,0.2316,0.2596,0.5088
+LS_162.jpg,BRRI,Leaf Scald,Tungro,0.3144,0.1926,0.4930
+LS_163.jpg,BRRI,Leaf Scald,Tungro,0.3349,0.1749,0.4902
+LS_164.jpg,BRRI,Leaf Scald,Tungro,0.2300,0.1072,0.6628
+LS_165.jpg,BRRI,Leaf Scald,Tungro,0.1650,0.2578,0.5772
+LS_166.jpg,BRRI,Leaf Scald,Tungro,0.2826,0.1515,0.5659
+LS_167.jpg,BRRI,Leaf Scald,Tungro,0.2977,0.2178,0.4845
+LS_168.jpg,BRRI,Leaf Scald,Tungro,0.3392,0.2048,0.4560
+LS_169.jpg,BRRI,Leaf Scald,Tungro,0.3174,0.2441,0.4384
+LS_17.jpg,BRRI,Leaf Scald,Tungro,0.2958,0.3183,0.3859
+LS_170.jpg,BRRI,Leaf Scald,Tungro,0.3958,0.0860,0.5182
+LS_171.jpg,BRRI,Leaf Scald,Tungro,0.2568,0.2844,0.4588
+LS_172.jpg,BRRI,Leaf Scald,Tungro,0.2961,0.1738,0.5301
+LS_173.jpg,BRRI,Leaf Scald,Tungro,0.2424,0.2233,0.5343
+LS_174.jpg,BRRI,Leaf Scald,Tungro,0.2852,0.2811,0.4338
+LS_175.jpg,BRRI,Leaf Scald,Tungro,0.3074,0.1729,0.5197
+LS_176.jpg,BRRI,Leaf Scald,Tungro,0.2675,0.2091,0.5235
+LS_177.jpg,BRRI,Leaf Scald,Tungro,0.1815,0.2143,0.6042
+LS_178.jpg,BRRI,Leaf Scald,Leaf Scald,0.3955,0.2104,0.3940
+LS_179.jpg,BRRI,Leaf Scald,Tungro,0.3365,0.1546,0.5088
+LS_18.jpg,BRRI,Leaf Scald,Tungro,0.2428,0.3122,0.4451
+LS_180.jpg,BRRI,Leaf Scald,Tungro,0.2776,0.1746,0.5478
+LS_181.jpg,BRRI,Leaf Scald,Tungro,0.2887,0.2509,0.4604
+LS_182.jpg,BRRI,Leaf Scald,Tungro,0.1904,0.2456,0.5639
+LS_183.jpg,BRRI,Leaf Scald,Tungro,0.1868,0.1805,0.6327
+LS_184.jpg,BRRI,Leaf Scald,Tungro,0.2660,0.3035,0.4306
+LS_185.jpg,BRRI,Leaf Scald,Tungro,0.2986,0.2580,0.4434
+LS_186.jpg,BRRI,Leaf Scald,Tungro,0.2422,0.3250,0.4328
+LS_187.jpg,BRRI,Leaf Scald,Tungro,0.2981,0.2581,0.4438
+LS_188.jpg,BRRI,Leaf Scald,Tungro,0.3093,0.3070,0.3837
+LS_189.jpg,BRRI,Leaf Scald,Tungro,0.3482,0.2915,0.3603
+LS_19.jpg,BRRI,Leaf Scald,Tungro,0.2759,0.1945,0.5297
+LS_190.jpg,BRRI,Leaf Scald,Tungro,0.3452,0.2661,0.3887
+LS_191.jpg,BRRI,Leaf Scald,Tungro,0.2377,0.1891,0.5733
+LS_192.jpg,BRRI,Leaf Scald,Tungro,0.2599,0.1816,0.5585
+LS_193.jpg,BRRI,Leaf Scald,Tungro,0.2364,0.1212,0.6424
+LS_194.jpg,BRRI,Leaf Scald,Tungro,0.2375,0.2110,0.5514
+LS_195.jpg,BRRI,Leaf Scald,Tungro,0.3641,0.1717,0.4642
+LS_196.jpg,BRRI,Leaf Scald,Leaf Scald,0.3697,0.2983,0.3319
+LS_197.jpg,BRRI,Leaf Scald,Tungro,0.3051,0.1860,0.5089
+LS_198.jpg,BRRI,Leaf Scald,Tungro,0.3948,0.2034,0.4018
+LS_199.jpg,BRRI,Leaf Scald,Tungro,0.1825,0.0678,0.7497
+LS_2.jpg,BRRI,Leaf Scald,Leaf Scald,0.3727,0.2874,0.3399
+LS_20.jpg,BRRI,Leaf Scald,Tungro,0.2806,0.1985,0.5209
+LS_200.jpg,BRRI,Leaf Scald,Tungro,0.3104,0.2705,0.4191
+LS_201.jpg,BRRI,Leaf Scald,Tungro,0.3255,0.1622,0.5123
+LS_202.jpg,BRRI,Leaf Scald,Tungro,0.3460,0.2167,0.4373
+LS_203.jpg,BRRI,Leaf Scald,Tungro,0.3169,0.2832,0.3999
+LS_204.jpg,BRRI,Leaf Scald,Tungro,0.2637,0.2253,0.5110
+LS_205.jpg,BRRI,Leaf Scald,Tungro,0.3347,0.2266,0.4388
+LS_206.jpg,BRRI,Leaf Scald,Tungro,0.3316,0.1638,0.5046
+LS_207.jpg,BRRI,Leaf Scald,Tungro,0.3033,0.2181,0.4786
+LS_208.jpg,BRRI,Leaf Scald,Tungro,0.2927,0.1981,0.5093
+LS_209.jpg,BRRI,Leaf Scald,Tungro,0.2653,0.1574,0.5773
+LS_21.jpg,BRRI,Leaf Scald,Tungro,0.2477,0.2128,0.5395
+LS_210.jpg,BRRI,Leaf Scald,Tungro,0.2173,0.2664,0.5164
+LS_211.jpg,BRRI,Leaf Scald,Tungro,0.3337,0.1606,0.5057
+LS_212.jpg,BRRI,Leaf Scald,Tungro,0.2332,0.2627,0.5041
+LS_213.jpg,BRRI,Leaf Scald,Tungro,0.3046,0.2841,0.4112
+LS_214.jpg,BRRI,Leaf Scald,Tungro,0.2183,0.2491,0.5326
+LS_215.jpg,BRRI,Leaf Scald,Tungro,0.2337,0.1480,0.6183
+LS_216.jpg,BRRI,Leaf Scald,Tungro,0.2556,0.1625,0.5818
+LS_217.jpg,BRRI,Leaf Scald,Tungro,0.2975,0.2643,0.4381
+LS_218.jpg,BRRI,Leaf Scald,Tungro,0.3236,0.1515,0.5249
+LS_219.jpg,BRRI,Leaf Scald,Tungro,0.0854,0.0365,0.8780
+LS_22.jpg,BRRI,Leaf Scald,Tungro,0.2509,0.2396,0.5095
+LS_220.jpg,BRRI,Leaf Scald,Tungro,0.3428,0.2206,0.4366
+LS_221.jpg,BRRI,Leaf Scald,Tungro,0.2438,0.1629,0.5933
+LS_222.jpg,BRRI,Leaf Scald,Tungro,0.2573,0.1635,0.5792
+LS_223.jpg,BRRI,Leaf Scald,Tungro,0.3137,0.1767,0.5096
+LS_224.jpg,BRRI,Leaf Scald,Tungro,0.2406,0.1634,0.5960
+LS_225.jpg,BRRI,Leaf Scald,Tungro,0.2776,0.1114,0.6110
+LS_226.jpg,BRRI,Leaf Scald,Tungro,0.2433,0.2103,0.5463
+LS_227.jpg,BRRI,Leaf Scald,Tungro,0.2758,0.3233,0.4010
+LS_228.jpg,BRRI,Leaf Scald,Tungro,0.2459,0.0818,0.6723
+LS_229.jpg,BRRI,Leaf Scald,Tungro,0.2495,0.2014,0.5491
+LS_23.jpg,BRRI,Leaf Scald,Tungro,0.2476,0.1773,0.5752
+LS_230.jpg,BRRI,Leaf Scald,Tungro,0.2674,0.2255,0.5072
+LS_231.jpg,BRRI,Leaf Scald,Leaf Scald,0.6753,0.1086,0.2162
+LS_232.jpg,BRRI,Leaf Scald,Tungro,0.2744,0.1708,0.5547
+LS_233.jpg,BRRI,Leaf Scald,Tungro,0.2264,0.0924,0.6812
+LS_234.jpg,BRRI,Leaf Scald,Tungro,0.3910,0.1501,0.4589
+LS_235.jpg,BRRI,Leaf Scald,Tungro,0.3209,0.3009,0.3782
+LS_236.jpg,BRRI,Leaf Scald,Tungro,0.2724,0.1505,0.5771
+LS_237.jpg,BRRI,Leaf Scald,Tungro,0.3262,0.1955,0.4782
+LS_238.jpg,BRRI,Leaf Scald,Tungro,0.3018,0.1241,0.5741
+LS_239.jpg,BRRI,Leaf Scald,Tungro,0.3125,0.2360,0.4515
+LS_24.jpg,BRRI,Leaf Scald,Leaf Scald,0.4096,0.1978,0.3926
+LS_240.jpg,BRRI,Leaf Scald,Tungro,0.3374,0.2603,0.4023
+LS_241.jpg,BRRI,Leaf Scald,Tungro,0.3145,0.2994,0.3862
+LS_242.jpg,BRRI,Leaf Scald,Tungro,0.2716,0.2700,0.4585
+LS_243.jpg,BRRI,Leaf Scald,Rice Blast,0.3034,0.3572,0.3393
+LS_244.jpg,BRRI,Leaf Scald,Tungro,0.3020,0.2688,0.4293
+LS_245.jpg,BRRI,Leaf Scald,Tungro,0.2237,0.2621,0.5142
+LS_246.jpg,BRRI,Leaf Scald,Tungro,0.2846,0.2093,0.5062
+LS_247.jpg,BRRI,Leaf Scald,Tungro,0.2286,0.2123,0.5591
+LS_248.jpg,BRRI,Leaf Scald,Tungro,0.2879,0.3034,0.4087
+LS_249.jpg,BRRI,Leaf Scald,Tungro,0.3355,0.2156,0.4488
+LS_25.jpg,BRRI,Leaf Scald,Tungro,0.3328,0.2228,0.4444
+LS_250.jpg,BRRI,Leaf Scald,Tungro,0.2650,0.1395,0.5955
+LS_251.jpg,BRRI,Leaf Scald,Tungro,0.3545,0.2088,0.4367
+LS_252.jpg,BRRI,Leaf Scald,Tungro,0.2518,0.2251,0.5231
+LS_253.jpg,BRRI,Leaf Scald,Leaf Scald,0.4666,0.1695,0.3640
+LS_254.jpg,BRRI,Leaf Scald,Tungro,0.3063,0.1680,0.5257
+LS_255.jpg,BRRI,Leaf Scald,Tungro,0.2759,0.1616,0.5625
+LS_256.jpg,BRRI,Leaf Scald,Tungro,0.1741,0.0913,0.7346
+LS_257.jpg,BRRI,Leaf Scald,Tungro,0.2747,0.2041,0.5212
+LS_258.jpg,BRRI,Leaf Scald,Tungro,0.2542,0.1910,0.5548
+LS_259.jpg,BRRI,Leaf Scald,Tungro,0.3415,0.2056,0.4529
+LS_26.jpg,BRRI,Leaf Scald,Tungro,0.1876,0.0975,0.7148
+LS_260.jpg,BRRI,Leaf Scald,Tungro,0.2990,0.1273,0.5737
+LS_261.jpg,BRRI,Leaf Scald,Leaf Scald,0.4389,0.1818,0.3793
+LS_262.jpg,BRRI,Leaf Scald,Tungro,0.3026,0.2140,0.4834
+LS_263.jpg,BRRI,Leaf Scald,Tungro,0.3414,0.1315,0.5271
+LS_264.jpg,BRRI,Leaf Scald,Tungro,0.3083,0.2920,0.3997
+LS_265.jpg,BRRI,Leaf Scald,Tungro,0.3046,0.2884,0.4070
+LS_266.jpg,BRRI,Leaf Scald,Tungro,0.3340,0.2524,0.4136
+LS_267.jpg,BRRI,Leaf Scald,Leaf Scald,0.3864,0.2319,0.3817
+LS_268.jpg,BRRI,Leaf Scald,Tungro,0.3776,0.2078,0.4146
+LS_269.jpg,BRRI,Leaf Scald,Tungro,0.2518,0.2251,0.5231
+LS_27.jpg,BRRI,Leaf Scald,Tungro,0.2580,0.1407,0.6013
+LS_270.jpg,BRRI,Leaf Scald,Tungro,0.3522,0.1750,0.4728
+LS_271.jpg,BRRI,Leaf Scald,Tungro,0.2254,0.1180,0.6566
+LS_272.jpg,BRRI,Leaf Scald,Tungro,0.2562,0.2181,0.5257
+LS_273.jpg,BRRI,Leaf Scald,Tungro,0.3749,0.1513,0.4738
+LS_274.jpg,BRRI,Leaf Scald,Tungro,0.2968,0.1200,0.5831
+LS_275.jpg,BRRI,Leaf Scald,Tungro,0.2420,0.1110,0.6471
+LS_276.jpg,BRRI,Leaf Scald,Tungro,0.3056,0.2991,0.3953
+LS_277.jpg,BRRI,Leaf Scald,Tungro,0.2587,0.1321,0.6092
+LS_278.jpg,BRRI,Leaf Scald,Tungro,0.2286,0.2101,0.5612
+LS_279.jpg,BRRI,Leaf Scald,Tungro,0.3498,0.1654,0.4848
+LS_28.jpg,BRRI,Leaf Scald,Tungro,0.1783,0.2671,0.5546
+LS_280.jpg,BRRI,Leaf Scald,Leaf Scald,0.6916,0.1626,0.1458
+LS_281.jpg,BRRI,Leaf Scald,Tungro,0.3330,0.2539,0.4132
+LS_282.jpg,BRRI,Leaf Scald,Tungro,0.3024,0.1072,0.5905
+LS_283.jpg,BRRI,Leaf Scald,Leaf Scald,0.3896,0.2786,0.3318
+LS_284.jpg,BRRI,Leaf Scald,Tungro,0.2882,0.3191,0.3928
+LS_285.jpg,BRRI,Leaf Scald,Tungro,0.2504,0.1610,0.5886
+LS_286.jpg,BRRI,Leaf Scald,Tungro,0.2977,0.1771,0.5252
+LS_287.jpg,BRRI,Leaf Scald,Leaf Scald,0.5634,0.0942,0.3424
+LS_288.jpg,BRRI,Leaf Scald,Tungro,0.3003,0.2440,0.4558
+LS_289.jpg,BRRI,Leaf Scald,Tungro,0.2265,0.2839,0.4897
+LS_29.jpg,BRRI,Leaf Scald,Tungro,0.2129,0.1252,0.6619
+LS_290.jpg,BRRI,Leaf Scald,Tungro,0.3094,0.2476,0.4431
+LS_291.jpg,BRRI,Leaf Scald,Tungro,0.3028,0.1718,0.5254
+LS_292.jpg,BRRI,Leaf Scald,Tungro,0.2908,0.2079,0.5013
+LS_293.jpg,BRRI,Leaf Scald,Tungro,0.2834,0.2678,0.4488
+LS_294.jpg,BRRI,Leaf Scald,Tungro,0.2743,0.2731,0.4526
+LS_295.jpg,BRRI,Leaf Scald,Tungro,0.3363,0.1312,0.5325
+LS_296.jpg,BRRI,Leaf Scald,Tungro,0.2008,0.1552,0.6440
+LS_297.jpg,BRRI,Leaf Scald,Tungro,0.2293,0.1727,0.5979
+LS_298.jpg,BRRI,Leaf Scald,Tungro,0.3199,0.1899,0.4902
+LS_299.jpg,BRRI,Leaf Scald,Tungro,0.2752,0.0934,0.6314
+LS_3.jpg,BRRI,Leaf Scald,Tungro,0.3318,0.2010,0.4673
+LS_30.jpg,BRRI,Leaf Scald,Tungro,0.2690,0.2941,0.4368
+LS_300.jpg,BRRI,Leaf Scald,Tungro,0.2723,0.1385,0.5892
+LS_301.jpg,BRRI,Leaf Scald,Tungro,0.3116,0.2676,0.4209
+LS_302.jpg,BRRI,Leaf Scald,Tungro,0.3031,0.1206,0.5764
+LS_303.jpg,BRRI,Leaf Scald,Tungro,0.2733,0.1675,0.5592
+LS_304.jpg,BRRI,Leaf Scald,Tungro,0.2234,0.2113,0.5652
+LS_305.jpg,BRRI,Leaf Scald,Tungro,0.2379,0.1264,0.6357
+LS_306.jpg,BRRI,Leaf Scald,Tungro,0.3496,0.2053,0.4452
+LS_307.jpg,BRRI,Leaf Scald,Tungro,0.2964,0.1623,0.5414
+LS_308.jpg,BRRI,Leaf Scald,Tungro,0.2666,0.2084,0.5250
+LS_309.jpg,BRRI,Leaf Scald,Tungro,0.2530,0.2223,0.5247
+LS_31.jpg,BRRI,Leaf Scald,Tungro,0.2877,0.2346,0.4777
+LS_310.jpg,BRRI,Leaf Scald,Tungro,0.2000,0.1698,0.6302
+LS_311.jpg,BRRI,Leaf Scald,Tungro,0.2775,0.1583,0.5642
+LS_312.jpg,BRRI,Leaf Scald,Tungro,0.2786,0.1944,0.5271
+LS_313.jpg,BRRI,Leaf Scald,Rice Blast,0.2403,0.4260,0.3336
+LS_314.jpg,BRRI,Leaf Scald,Tungro,0.2955,0.2833,0.4212
+LS_315.jpg,BRRI,Leaf Scald,Tungro,0.2892,0.2277,0.4831
+LS_316.jpg,BRRI,Leaf Scald,Tungro,0.2741,0.1621,0.5638
+LS_317.jpg,BRRI,Leaf Scald,Tungro,0.2526,0.1859,0.5615
+LS_318.jpg,BRRI,Leaf Scald,Tungro,0.3350,0.3145,0.3505
+LS_319.jpg,BRRI,Leaf Scald,Tungro,0.2626,0.1937,0.5437
+LS_32.jpg,BRRI,Leaf Scald,Tungro,0.1475,0.1259,0.7266
+LS_320.jpg,BRRI,Leaf Scald,Tungro,0.2982,0.2199,0.4819
+LS_321.jpg,BRRI,Leaf Scald,Tungro,0.2512,0.2076,0.5412
+LS_322.jpg,BRRI,Leaf Scald,Tungro,0.2509,0.2220,0.5271
+LS_323.jpg,BRRI,Leaf Scald,Tungro,0.3412,0.1783,0.4805
+LS_324.jpg,BRRI,Leaf Scald,Tungro,0.2466,0.1870,0.5664
+LS_325.jpg,BRRI,Leaf Scald,Leaf Scald,0.4278,0.2656,0.3066
+LS_326.jpg,BRRI,Leaf Scald,Leaf Scald,0.6137,0.1463,0.2400
+LS_327.jpg,BRRI,Leaf Scald,Tungro,0.3015,0.2061,0.4924
+LS_328.jpg,BRRI,Leaf Scald,Tungro,0.1847,0.3328,0.4825
+LS_329.jpg,BRRI,Leaf Scald,Rice Blast,0.3768,0.4285,0.1947
+LS_33.jpg,BRRI,Leaf Scald,Tungro,0.2853,0.1416,0.5731
+LS_330.jpg,BRRI,Leaf Scald,Tungro,0.4426,0.0996,0.4578
+LS_331.jpg,BRRI,Leaf Scald,Leaf Scald,0.4892,0.0917,0.4192
+LS_332.jpg,BRRI,Leaf Scald,Tungro,0.3043,0.2489,0.4468
+LS_333.jpg,BRRI,Leaf Scald,Leaf Scald,0.5755,0.1336,0.2909
+LS_334.jpg,BRRI,Leaf Scald,Tungro,0.2223,0.2103,0.5673
+LS_335.jpg,BRRI,Leaf Scald,Tungro,0.3282,0.1725,0.4993
+LS_336.jpg,BRRI,Leaf Scald,Tungro,0.3269,0.2455,0.4276
+LS_337.jpg,BRRI,Leaf Scald,Tungro,0.2153,0.2121,0.5726
+LS_338.jpg,BRRI,Leaf Scald,Tungro,0.2812,0.1949,0.5239
+LS_339.jpg,BRRI,Leaf Scald,Tungro,0.2616,0.1750,0.5634
+LS_34.jpg,BRRI,Leaf Scald,Tungro,0.2806,0.2509,0.4685
+LS_340.jpg,BRRI,Leaf Scald,Tungro,0.1495,0.1094,0.7411
+LS_341.jpg,BRRI,Leaf Scald,Rice Blast,0.2685,0.3722,0.3593
+LS_342.jpg,BRRI,Leaf Scald,Tungro,0.2918,0.2164,0.4918
+LS_343.jpg,BRRI,Leaf Scald,Tungro,0.2587,0.2038,0.5375
+LS_344.jpg,BRRI,Leaf Scald,Tungro,0.2688,0.2979,0.4333
+LS_345.jpg,BRRI,Leaf Scald,Tungro,0.2705,0.2609,0.4686
+LS_346.jpg,BRRI,Leaf Scald,Tungro,0.2575,0.0969,0.6455
+LS_347.jpg,BRRI,Leaf Scald,Tungro,0.2480,0.1709,0.5811
+LS_348.jpg,BRRI,Leaf Scald,Rice Blast,0.2865,0.3600,0.3535
+LS_349.jpg,BRRI,Leaf Scald,Tungro,0.2958,0.1538,0.5504
+LS_35.jpg,BRRI,Leaf Scald,Tungro,0.3789,0.1171,0.5040
+LS_350.jpg,BRRI,Leaf Scald,Tungro,0.3389,0.1942,0.4669
+LS_351.jpg,BRRI,Leaf Scald,Tungro,0.2433,0.1898,0.5669
+LS_352.jpg,BRRI,Leaf Scald,Tungro,0.2101,0.1799,0.6099
+LS_353.jpg,BRRI,Leaf Scald,Tungro,0.2622,0.1435,0.5943
+LS_354.jpg,BRRI,Leaf Scald,Tungro,0.2352,0.0889,0.6759
+LS_355.jpg,BRRI,Leaf Scald,Tungro,0.2498,0.2766,0.4736
+LS_356.jpg,BRRI,Leaf Scald,Tungro,0.3631,0.2264,0.4105
+LS_357.jpg,BRRI,Leaf Scald,Tungro,0.2693,0.3381,0.3926
+LS_358.jpg,BRRI,Leaf Scald,Tungro,0.2862,0.1218,0.5920
+LS_359.jpg,BRRI,Leaf Scald,Tungro,0.2841,0.2480,0.4680
+LS_36.jpg,BRRI,Leaf Scald,Tungro,0.2771,0.1757,0.5472
+LS_360.jpg,BRRI,Leaf Scald,Tungro,0.3760,0.1409,0.4831
+LS_361.jpg,BRRI,Leaf Scald,Tungro,0.3134,0.1097,0.5769
+LS_362.jpg,BRRI,Leaf Scald,Tungro,0.2876,0.1473,0.5651
+LS_363.jpg,BRRI,Leaf Scald,Leaf Scald,0.5573,0.1694,0.2732
+LS_364.jpg,BRRI,Leaf Scald,Tungro,0.2844,0.2787,0.4369
+LS_365.jpg,BRRI,Leaf Scald,Tungro,0.3107,0.1453,0.5440
+LS_366.jpg,BRRI,Leaf Scald,Tungro,0.3297,0.1287,0.5416
+LS_367.jpg,BRRI,Leaf Scald,Tungro,0.3248,0.1138,0.5614
+LS_368.jpg,BRRI,Leaf Scald,Tungro,0.3517,0.2089,0.4394
+LS_369.jpg,BRRI,Leaf Scald,Tungro,0.3696,0.0471,0.5834
+LS_37.jpg,BRRI,Leaf Scald,Tungro,0.3196,0.1944,0.4860
+LS_370.jpg,BRRI,Leaf Scald,Tungro,0.1691,0.0965,0.7344
+LS_371.jpg,BRRI,Leaf Scald,Tungro,0.3467,0.1348,0.5184
+LS_372.jpg,BRRI,Leaf Scald,Tungro,0.1481,0.0772,0.7747
+LS_373.jpg,BRRI,Leaf Scald,Tungro,0.3044,0.1983,0.4972
+LS_374.jpg,BRRI,Leaf Scald,Tungro,0.3236,0.1792,0.4973
+LS_375.jpg,BRRI,Leaf Scald,Tungro,0.2827,0.1562,0.5610
+LS_376.jpg,BRRI,Leaf Scald,Tungro,0.2306,0.2958,0.4735
+LS_377.jpg,BRRI,Leaf Scald,Tungro,0.1905,0.3227,0.4868
+LS_378.jpg,BRRI,Leaf Scald,Tungro,0.3184,0.1360,0.5456
+LS_379.jpg,BRRI,Leaf Scald,Tungro,0.2191,0.2184,0.5626
+LS_38.jpg,BRRI,Leaf Scald,Tungro,0.2434,0.2719,0.4847
+LS_380.jpg,BRRI,Leaf Scald,Leaf Scald,0.5723,0.1236,0.3041
+LS_381.jpg,BRRI,Leaf Scald,Leaf Scald,0.5086,0.0994,0.3921
+LS_382.jpg,BRRI,Leaf Scald,Tungro,0.3239,0.1882,0.4879
+LS_383.jpg,BRRI,Leaf Scald,Tungro,0.2357,0.3236,0.4406
+LS_384.jpg,BRRI,Leaf Scald,Tungro,0.2180,0.1777,0.6044
+LS_385.jpg,BRRI,Leaf Scald,Tungro,0.2512,0.1882,0.5605
+LS_386.jpg,BRRI,Leaf Scald,Tungro,0.2217,0.1513,0.6270
+LS_387.jpg,BRRI,Leaf Scald,Tungro,0.3649,0.2668,0.3683
+LS_388.jpg,BRRI,Leaf Scald,Tungro,0.2774,0.2095,0.5131
+LS_389.jpg,BRRI,Leaf Scald,Tungro,0.2752,0.0329,0.6918
+LS_39.jpg,BRRI,Leaf Scald,Tungro,0.3255,0.1848,0.4896
+LS_390.jpg,BRRI,Leaf Scald,Tungro,0.2407,0.2379,0.5214
+LS_391.jpg,BRRI,Leaf Scald,Tungro,0.2433,0.1882,0.5685
+LS_392.jpg,BRRI,Leaf Scald,Tungro,0.1523,0.1254,0.7222
+LS_393.jpg,BRRI,Leaf Scald,Tungro,0.1976,0.2385,0.5639
+LS_394.jpg,BRRI,Leaf Scald,Rice Blast,0.3308,0.3568,0.3124
+LS_395.jpg,BRRI,Leaf Scald,Tungro,0.3986,0.1932,0.4082
+LS_396.jpg,BRRI,Leaf Scald,Tungro,0.3237,0.2188,0.4575
+LS_397.jpg,BRRI,Leaf Scald,Tungro,0.2388,0.2595,0.5017
+LS_398.jpg,BRRI,Leaf Scald,Tungro,0.3796,0.1812,0.4392
+LS_399.jpg,BRRI,Leaf Scald,Tungro,0.2507,0.2337,0.5156
+LS_4.jpg,BRRI,Leaf Scald,Tungro,0.1671,0.0791,0.7538
+LS_40.jpg,BRRI,Leaf Scald,Tungro,0.2423,0.1786,0.5791
+LS_400.jpg,BRRI,Leaf Scald,Tungro,0.3626,0.1459,0.4916
+LS_401.jpg,BRRI,Leaf Scald,Tungro,0.3301,0.1887,0.4812
+LS_402.jpg,BRRI,Leaf Scald,Tungro,0.3394,0.2033,0.4573
+LS_403.jpg,BRRI,Leaf Scald,Tungro,0.3025,0.3082,0.3892
+LS_404.jpg,BRRI,Leaf Scald,Tungro,0.3474,0.2116,0.4410
+LS_405.jpg,BRRI,Leaf Scald,Tungro,0.3630,0.2003,0.4367
+LS_406.jpg,BRRI,Leaf Scald,Tungro,0.2530,0.2073,0.5397
+LS_407.jpg,BRRI,Leaf Scald,Tungro,0.1942,0.2148,0.5910
+LS_408.jpg,BRRI,Leaf Scald,Tungro,0.1581,0.0854,0.7564
+LS_409.jpg,BRRI,Leaf Scald,Tungro,0.2422,0.2067,0.5511
+LS_41.jpg,BRRI,Leaf Scald,Tungro,0.3556,0.1380,0.5064
+LS_410.jpg,BRRI,Leaf Scald,Tungro,0.2244,0.2568,0.5187
+LS_411.jpg,BRRI,Leaf Scald,Tungro,0.3032,0.2396,0.4572
+LS_412.jpg,BRRI,Leaf Scald,Tungro,0.3104,0.2254,0.4641
+LS_413.jpg,BRRI,Leaf Scald,Tungro,0.2061,0.2570,0.5369
+LS_414.jpg,BRRI,Leaf Scald,Tungro,0.3535,0.2773,0.3693
+LS_415.jpg,BRRI,Leaf Scald,Tungro,0.3311,0.3001,0.3688
+LS_416.jpg,BRRI,Leaf Scald,Tungro,0.2537,0.1976,0.5487
+LS_417.jpg,BRRI,Leaf Scald,Tungro,0.2730,0.2887,0.4383
+LS_418.jpg,BRRI,Leaf Scald,Tungro,0.2921,0.2132,0.4948
+LS_419.jpg,BRRI,Leaf Scald,Leaf Scald,0.4038,0.2935,0.3027
+LS_42.jpg,BRRI,Leaf Scald,Tungro,0.3361,0.2139,0.4500
+LS_420.jpg,BRRI,Leaf Scald,Tungro,0.2453,0.2570,0.4977
+LS_421.jpg,BRRI,Leaf Scald,Tungro,0.2782,0.2535,0.4682
+LS_43.jpg,BRRI,Leaf Scald,Tungro,0.2760,0.1085,0.6155
+LS_44.jpg,BRRI,Leaf Scald,Leaf Scald,0.4510,0.1740,0.3750
+LS_45.jpg,BRRI,Leaf Scald,Tungro,0.3592,0.1730,0.4678
+LS_46.jpg,BRRI,Leaf Scald,Tungro,0.2685,0.2313,0.5002
+LS_47.jpg,BRRI,Leaf Scald,Tungro,0.2490,0.2598,0.4912
+LS_48.jpg,BRRI,Leaf Scald,Tungro,0.2977,0.1836,0.5187
+LS_49.jpg,BRRI,Leaf Scald,Tungro,0.2898,0.2326,0.4776
+LS_5.jpg,BRRI,Leaf Scald,Tungro,0.2988,0.2398,0.4614
+LS_50.jpg,BRRI,Leaf Scald,Tungro,0.1848,0.1863,0.6290
+LS_51.jpg,BRRI,Leaf Scald,Tungro,0.2232,0.1137,0.6631
+LS_52.jpg,BRRI,Leaf Scald,Leaf Scald,0.4252,0.3449,0.2300
+LS_53.jpg,BRRI,Leaf Scald,Tungro,0.3091,0.2797,0.4112
+LS_54.jpg,BRRI,Leaf Scald,Tungro,0.2536,0.2418,0.5046
+LS_55.jpg,BRRI,Leaf Scald,Tungro,0.3056,0.1160,0.5784
+LS_56.jpg,BRRI,Leaf Scald,Tungro,0.2973,0.2707,0.4320
+LS_57.jpg,BRRI,Leaf Scald,Tungro,0.3087,0.1393,0.5520
+LS_58.jpg,BRRI,Leaf Scald,Tungro,0.2818,0.2159,0.5023
+LS_59.jpg,BRRI,Leaf Scald,Tungro,0.3624,0.1363,0.5013
+LS_6.jpg,BRRI,Leaf Scald,Tungro,0.1319,0.1012,0.7669
+LS_60.jpg,BRRI,Leaf Scald,Tungro,0.2740,0.1934,0.5327
+LS_61.jpg,BRRI,Leaf Scald,Tungro,0.3390,0.2711,0.3899
+LS_62.jpg,BRRI,Leaf Scald,Tungro,0.2951,0.2315,0.4734
+LS_63.jpg,BRRI,Leaf Scald,Tungro,0.2955,0.1558,0.5487
+LS_64.jpg,BRRI,Leaf Scald,Leaf Scald,0.4593,0.0997,0.4410
+LS_65.jpg,BRRI,Leaf Scald,Tungro,0.3146,0.2869,0.3986
+LS_66.jpg,BRRI,Leaf Scald,Tungro,0.1990,0.1069,0.6942
+LS_67.jpg,BRRI,Leaf Scald,Tungro,0.3439,0.1634,0.4928
+LS_68.jpg,BRRI,Leaf Scald,Tungro,0.2908,0.2141,0.4950
+LS_69.jpg,BRRI,Leaf Scald,Tungro,0.2724,0.2448,0.4828
+LS_7.jpg,BRRI,Leaf Scald,Tungro,0.2918,0.1750,0.5333
+LS_70.jpg,BRRI,Leaf Scald,Tungro,0.2161,0.0859,0.6980
+LS_71.jpg,BRRI,Leaf Scald,Tungro,0.3736,0.1674,0.4590
+LS_72.jpg,BRRI,Leaf Scald,Tungro,0.3062,0.2187,0.4750
+LS_73.jpg,BRRI,Leaf Scald,Tungro,0.2621,0.1217,0.6162
+LS_74.jpg,BRRI,Leaf Scald,Tungro,0.2817,0.1201,0.5981
+LS_75.jpg,BRRI,Leaf Scald,Tungro,0.3208,0.2666,0.4126
+LS_76.jpg,BRRI,Leaf Scald,Tungro,0.2391,0.1039,0.6570
+LS_77.jpg,BRRI,Leaf Scald,Tungro,0.2120,0.1778,0.6103
+LS_78.jpg,BRRI,Leaf Scald,Tungro,0.2061,0.1757,0.6183
+LS_79.jpg,BRRI,Leaf Scald,Tungro,0.2909,0.2271,0.4821
+LS_8.jpg,BRRI,Leaf Scald,Tungro,0.3058,0.3023,0.3919
+LS_80.jpg,BRRI,Leaf Scald,Tungro,0.3229,0.1721,0.5050
+LS_81.jpg,BRRI,Leaf Scald,Tungro,0.2250,0.1762,0.5988
+LS_82.jpg,BRRI,Leaf Scald,Tungro,0.2917,0.2670,0.4413
+LS_83.jpg,BRRI,Leaf Scald,Tungro,0.3142,0.2713,0.4145
+LS_84.jpg,BRRI,Leaf Scald,Tungro,0.2430,0.1044,0.6526
+LS_85.jpg,BRRI,Leaf Scald,Tungro,0.2359,0.2768,0.4873
+LS_86.jpg,BRRI,Leaf Scald,Tungro,0.2647,0.2249,0.5104
+LS_87.jpg,BRRI,Leaf Scald,Tungro,0.2855,0.2011,0.5135
+LS_88.jpg,BRRI,Leaf Scald,Tungro,0.3043,0.2506,0.4451
+LS_89.jpg,BRRI,Leaf Scald,Tungro,0.2465,0.3480,0.4055
+LS_9.jpg,BRRI,Leaf Scald,Tungro,0.2976,0.2615,0.4409
+LS_90.jpg,BRRI,Leaf Scald,Tungro,0.2025,0.1066,0.6908
+LS_91.jpg,BRRI,Leaf Scald,Tungro,0.3034,0.1896,0.5070
+LS_92.jpg,BRRI,Leaf Scald,Tungro,0.2513,0.3251,0.4236
+LS_93.jpg,BRRI,Leaf Scald,Leaf Scald,0.4199,0.2063,0.3738
+LS_94.jpg,BRRI,Leaf Scald,Tungro,0.2609,0.1866,0.5525
+LS_95.jpg,BRRI,Leaf Scald,Tungro,0.4012,0.1283,0.4705
+LS_96.jpg,BRRI,Leaf Scald,Tungro,0.3316,0.1667,0.5017
+LS_97.jpg,BRRI,Leaf Scald,Tungro,0.3621,0.2159,0.4220
+LS_98.jpg,BRRI,Leaf Scald,Tungro,0.2298,0.1862,0.5840
+LS_99.jpg,BRRI,Leaf Scald,Tungro,0.1382,0.1363,0.7255

@@ -1,0 +1,19 @@
+Run cross_RiceLeafBD_to_BRRI_efficientnet_b0: labels=['Healthy', 'Tungro']
+  train=664 val=118 test=842
+  epoch 1 (phase 1) loss=0.4986 val_macro_f1=0.9617 [103.8s]
+  epoch 2 (phase 1) loss=0.2551 val_macro_f1=0.9809 [101.6s]
+  epoch 3 (phase 1) loss=0.1772 val_macro_f1=0.9904 [99.7s]
+  epoch 4 (phase 2) loss=0.1006 val_macro_f1=0.9904 [104.7s]
+  epoch 5 (phase 2) loss=0.0496 val_macro_f1=1.0000 [108.9s]
+  epoch 6 (phase 2) loss=0.0361 val_macro_f1=1.0000 [110.5s]
+  epoch 7 (phase 2) loss=0.0205 val_macro_f1=1.0000 [105.0s]
+{
+  "accuracy": 0.6912114014251781,
+  "macro_f1": 0.6623939005132253,
+  "weighted_f1": 0.7050344303179035,
+  "roc_auc_ovr_macro": null,
+  "parameters": 4010110,
+  "model_file_mb": 16.35,
+  "cpu_inference_ms_per_image": 65.6
+}
+Finished cross_RiceLeafBD_to_BRRI_efficientnet_b0 in 12.2 min (training)

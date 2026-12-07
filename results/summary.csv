@@ -1,0 +1,6 @@
+run,arch,mode,source,target,classes,n_train,n_test,accuracy,macro_f1,weighted_f1,roc_auc_ovr_macro,best_val_macro_f1,parameters,model_file_mb,cpu_inference_ms_per_image
+combined_mobilenet_v2,mobilenet_v2,combined,combined,combined (held-out test),6,2941,631,0.8114,0.8177,0.8103,0.9731,0.7841,2231558,9.17,52.5
+combined_efficientnet_b0,efficientnet_b0,combined,combined,combined (held-out test),6,2941,631,0.8288,0.829,0.8283,0.9752,0.7942,4015234,16.36,71.1
+cross_RiceLeafBD_to_BRRI_efficientnet_b0,efficientnet_b0,cross,RiceLeafBD,BRRI,2,664,842,0.6912,0.6624,0.705,0.7611,1.0,4010110,16.35,65.6
+cross_BRRI_to_RiceLeafBD_efficientnet_b0,efficientnet_b0,cross,BRRI,RiceLeafBD,2,715,782,0.6483,0.6027,0.6506,0.6545,0.862,4010110,16.35,39.6
+cross_Dhan-Shomadhan_to_BRRI_efficientnet_b0,efficientnet_b0,cross,Dhan-Shomadhan,BRRI,3,581,1356,0.2013,0.1566,0.1192,0.5161,0.7265,4011391,16.36,57.1
